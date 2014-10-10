@@ -3,7 +3,7 @@
 | --- | :---
 |1.   | Do not cause harm to your team, or in any way purposely disturb the normal flow of game, e.g.:<ul><li>Intentional team killing (TK);</li><li>Any kind of disruptive actions targeted against friendly forces;</li><li>Sabotage;</li><li>Aimless use of weapons at spawn point;</li><li>Hijacking of vehicles (sea, air or land) previously occupied by friendlies;</li><li>Off-topic chatter, or flood – broadcasting repetitive voice/text messages in short succession;</li><li>Disclosure of game strategies or any tactical information to opposing team, thus providing an unfair competitive advantage to one of the sides.</li></ul>
 |2.   | While strongly discouraged, the use of profanities in communication is generally permissible, though only in contextual and non-excessive manner.
-|3.   | In-game flame wars and trolling are strictly prohibited. Do not provoke or verbally insult neither other players nor RW administration.
+|3.   | In-game flame wars and trolling are strictly prohibited. Do not provoke or verbally insult fellow players or RW administrators.
 |4.   | You are not allowed to play with an empty nickname, or one that contains or implies obscene or offensive wordplay. Your nickname is the call sign that other players use to address you in game, and as such has to have easy pronunciation and readability.
 |5.   | Do not advertise to fellow players any third-party (non-RW) game servers, or recruit them for membership in projects unrelated to TEHGAM.
 |6.   | Do not use any third-party programs or hacking techniques that allow for unfair competitive advantage, e.g.:<ul><li>Cheat codes;</li><li>Scripting hacks;</li><li>BattleEye engine workarounds.</li></ul>
