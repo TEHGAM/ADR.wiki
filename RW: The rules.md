@@ -13,4 +13,4 @@
 |10.  | Do not take or occupy without permission any bonus vehicles, awarded to the team and spawned on specifically marked locations at base for completing Side Missions. The immediate right to use and transfer ownership of specific bonus vehicles to other players belongs to player(s) who actually took part in completion of corresponding Side Missions.
 |11.  | RW game servers provide a common playground for everyone to enjoy, and not meant as a training camp for individual players. To learn how certain game mechanics work, first go through the available tutorial missions (Bootcamp). To then practice particular skills in a sandbox environment, use the constraints of game Editor before even joining a multiplayer game.
 
-> By adhering to the aforementioned eleven rules you decrease the likelihood of you being kicked out or even outright banned from RW servers to an “anything's possible” 1% chance.
+> By adhering to the aforementioned eleven rules you decrease the likelihood of you being kicked out or even outright banned from RW servers to an “anything's possible” 1% chance. Enjoy the game!
