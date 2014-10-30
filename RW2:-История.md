@@ -7,7 +7,7 @@
     <th align="right">О выпуске</th>
   </tr>
   <tr>
-    <td colspan="4" rowspan="4" valign="top" width="70%">
+    <td colspan="4" rowspan="4" valign="top" width="65%">
      <ul>
       <li>
 Проведена работа над упрощением исходных текстов для достижения более кратких, быстро читаемых и направленных игровых сообщений;
@@ -16,7 +16,7 @@
 Переименовали допзадание «Пусковики» на более понятный вариант «Система ПВО» (предложение от <a href="http://www.tehgam.com/memberlist.php?mode=viewprofile&u=745">Sky</a>);
       </li>
       <li>
-Исправили ошибку форматирование в сообщений о возрождении на базе (см. SHA: <a href="https://github.com/TEHGAM/RW2/commit/2d3cd11ac0e32ea15fbc37937f18c5437615b700">2d3cd11</a>);
+Исправили ошибку форматирования в сообщений о возрождении на базе (см. SHA: <a href="https://github.com/TEHGAM/RW2/commit/2d3cd11ac0e32ea15fbc37937f18c5437615b700">2d3cd11</a>);
       </li>
      </ul>
     </td>
