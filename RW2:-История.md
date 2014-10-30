@@ -7,7 +7,7 @@
     <th align="right">О выпуске</th>
   </tr>
   <tr>
-    <td colspan="4" rowspan="4" valign="top" width="65%">
+    <td colspan="4" rowspan="4" valign="top" width="60%">
      <ul>
       <li>
 Проведена работа над упрощением исходных текстов для достижения более кратких, быстро читаемых и направленных игровых сообщений;
