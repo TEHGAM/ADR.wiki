@@ -7,7 +7,7 @@
     <th align="right">О выпуске</th>
   </tr>
   <tr>
-    <td colspan="4" rowspan="4" valign="top" width="60%">
+    <td colspan="4" rowspan="4" valign="top" width="70%">
      <ul>
       <li>
 Проведена работа над упрощением исходных текстов для достижения более кратких, быстро читаемых и направленных игровых сообщений;
@@ -16,20 +16,20 @@
 Переименовали допзадание «Пусковики» на более понятный вариант «Система ПВО» (предложение от <a href="http://www.tehgam.com/memberlist.php?mode=viewprofile&u=745">Sky</a>);
       </li>
       <li>
-Исправили ошибку форматирования в сообщений о возрождении на базе (см. SHA: <a href="https://github.com/TEHGAM/RW2/commit/2d3cd11ac0e32ea15fbc37937f18c5437615b700">2d3cd11</a>);
+Исправили ошибку форматирования в сообщений о возрождении на базе (заметил <a href="http://www.tehgam.com/viewtopic.php?p=10783#p10783">Noart</a>).
       </li>
      </ul>
     </td>
     <td valign="top" align="right">Текущая версия<br /><code>3.2.1</code></td>
   </tr>
   <tr>
-    <td valign="top" align="right">Последнее обновление<br />25 октября 2014 г</td>
+    <td valign="top" align="right">Дата обновления<br />25 октября 2014 г</td>
   </tr>
   <tr>
     <td valign="top" align="right">Автор сборки<br /><a href="https://github.com/tym32167" title="Царь">tym32167</a></td>
   </tr>
   <tr>
-    <td valign="top" align="right">Журнализация изменений<br /><a href="https://github.com/Tourorist" title="Шут гороховый">Tourorist</a></td>
+    <td valign="top" align="right">Журнализация<br /><a href="https://github.com/Tourorist" title="Шут гороховый">Tourorist</a></td>
   </tr>
 </table>
 
