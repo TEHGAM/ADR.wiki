@@ -1,0 +1,12 @@
+To appeal an existing punishment, create a new forum topic in the [Bans](http://www.tehgam.com/viewforum.php?f=55) section. Therein, provide information in accordance with instructions and adhering to the format shown below.
+
+| Field           | Entry
+|:--------------- | :-----
+| 1.Nickname      | Your ingame handle under which you played during the time of incident.<ul><li>`e.g.` _Iosif Vosurionovich Tehgam_</li></ul>
+| 2.Your GUID     | To find out your [GUID](https://en.wikipedia.org/wiki/GUID), join any ARMA 3 server and type "`#beclient guid`" into chat window. Write down or copy the series of characters shown on screen - that is your GUID.<ul><li>`e.g.` _0be969b86328865bcce09a8a362ba98a_</li></ul>
+| 3.Server        | Name of [game server](http://mon.tehgam.com/) where you received current ban.<ul><li>`e.g.` _Russian War #6_</li></ul>
+| 4.Time and date | The approximate time that current ban was issued. If not MSK, then please make sure to mention the time zone.<ul><li>`e.g.` _25.10.2014, around 13:15 (UTC+2)_</li></ul>
+| 5.Grounds       | What was the reason as stated by administrator who banned you.<ul><li>`e.g.` _Intentional team killing (a.1), offensive wordplay in nickname (a.4)._</li></ul>
+| 6.Comment       | If you don't  consider yourself to be guilty of the stated violations, then please use this field to state your innocence and explain why you have been erroneously punished. However, if you fully acknowledge the wrongdoing, then simply repent and ask for pardon.<ul><li>`e.g.` _Sorry about the team killing, won't happend again. As for the nickname, it was a joke in poor taste; nothing against Vosur or Stalin._</li></ul>
+
+> Any appeals submitted without adhering to the above format, or with missing key information, will be deleted without notice!
