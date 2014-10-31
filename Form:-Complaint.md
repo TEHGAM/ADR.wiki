@@ -3,7 +3,7 @@ To expedite and simplify the review process, only statements compiled using the 
 | Field          | Entry
 |:-------------- | :-----
 | 1.Server       | Name of RW server where the specified violation has occurred.<ul><li>`e.g.` _Russian War #1_</li></ul>
-| 2.Nickname     | Your ingame handle under which you played during the time of incident. <ul><li>`e.g..` _[GHOST]Stelz_</li></ul>
+| 2.Nickname     | Your ingame handle under which you played during the time of incident. <ul><li>`e.g.` _[GHOST]Stelz_</li></ul>
 | 3.Witnesses    | Nicknames of other players who can verify your statement, by being witnesses or third party to the incident in question.<ul><li>`e.g.` _ArNaGEdoL_</li></ul>
 | 4.Perpetrators | The player(s) against whom this complaint is addressed.<ul><li>`e.g.` _Pothunter_</li></ul>
 | 5.Violations   | Specify articles of the server rules that have been violated by the aforementioned player.<ul><li>`e.g.` _Without asking for permission, this guy hopped into my chopper and proceeded to shoot at (and eventually down) another friendly helicopter, totalling in 3 TKs._</li></ul>
