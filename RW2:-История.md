@@ -10,26 +10,26 @@
     <td colspan="4" rowspan="4" valign="top" width="70%">
      <ul>
       <li>
-Проведена работа над упрощением исходных текстов для достижения более кратких, быстро читаемых и направленных игровых сообщении;
+Добавили три вертолета из нового официального дополнения;
       </li>
       <li>
-Переименовали допзадание «Пусковики» на более понятный вариант «Система ПВО» (предложение от <a href="http://www.tehgam.com/memberlist.php?mode=viewprofile&u=745">Sky</a>);
+Перенесли ящики со снаряжением и экипировкой для игроков в терминал;
       </li>
       <li>
-Исправили ошибку форматирования в сообщений о возрождении на базе (заметил <a href="http://www.tehgam.com/viewtopic.php?p=10783#p10783">Noart</a>).
+Добавили библиотеку <a href="http://www.rtdynamics.com/">RotorLib</a> на сервер.
       </li>
      </ul>
     </td>
-    <td valign="top" align="right">Текущая версия<br /><code>3.2.1</code></td>
+    <td valign="top" align="right">Текущая версия<br /><code>3.3</code></td>
   </tr>
   <tr>
-    <td valign="top" align="right">Дата обновления<br />25 октября 2014 г</td>
+    <td valign="top" align="right">Дата обновления<br />5 ноября 2014 г</td>
   </tr>
   <tr>
-    <td valign="top" align="right">Автор сборки<br /><a href="https://github.com/tym32167" title="Царь">tym32167</a></td>
+    <td valign="top" align="right">Автор сборки<br /><a href="https://github.com/vosur">vosur</a></td>
   </tr>
   <tr>
-    <td valign="top" align="right">Журнализация<br /><a href="https://github.com/Tourorist" title="Шут гороховый">Tourorist</a></td>
+    <td valign="top" align="right">Журнализация<br /><a href="https://github.com/Tourorist">Tourorist</a></td>
   </tr>
 </table>
 
@@ -38,6 +38,7 @@
 
 | Версия  | Изменения
 | :------ | :--------
+| `3.2.1` | <ul><li>Проведена работа над упрощением исходных текстов для достижения более кратких, быстро читаемых и направленных игровых сообщении;</li><li>Переименовали допзадание «Пусковики» на более понятный вариант «Система ПВО» (предложение от [Sky](http://www.tehgam.com/memberlist.php?mode=viewprofile&u=745));</li><li>Исправили ошибку форматирования в сообщений о возрождении на базе (заметил [Noart](http://www.tehgam.com/viewtopic.php?p=10783#p10783)).</li></ul>
 | `3.2`   | <ul><li>Добавлен скрипт [индикации целей](http://www.armaholic.com/page.php?id=27039) для техники (за авторством [longbow](https://github.com/ussrlongbow/));</li><li>Отключили баллистический компьютер миномёта;</li><li>Поменяли боевой вертолёт Хеллккэт на его транспортную модификацию.</li></ul>
 | `3.1.1` | <ul><li>Добавлен Хеллккэт возле нынешнего местоположения Пауни, на территории авиаангаров.</li></ul>
 | `3.1`   | <ul><li>Переформатировали ряд игровых сообщений в виду пространственных ограничений интерфейса.</li></ul>
