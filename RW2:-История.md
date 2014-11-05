@@ -26,7 +26,7 @@
     <td valign="top" align="right">Дата обновления<br />5 ноября 2014 г</td>
   </tr>
   <tr>
-    <td valign="top" align="right">Автор сборки<br /><a href="https://github.com/vosur">vosur</a></td>
+    <td valign="top" align="right">Автор сборки<br /><a href="https://github.com/tym32167" title="Царь">tym32167</a></td>
   </tr>
   <tr>
     <td valign="top" align="right">Журнализация<br /><a href="https://github.com/Tourorist">Tourorist</a></td>
