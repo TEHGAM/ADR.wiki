@@ -1,0 +1,11 @@
+#### General information about RW2 server
+| Name       | Russian War #2 (www.tehgam.com)
+| :--------- | :------------------------------
+| IP address | `213.21.12.135:2302`
+| Slots      | 35
+| Mission    | [Invade & Annex](http://tehgam.com/viewtopic.php?f=4&t=807) [`ver.3.2.1`] - a cooperative mission, which in its composition and features resembles the well-known Domination mod. The main developer and author of the original version is [Rarek](https://github.com/jpwilliams), as well as [Ahoy World](http://www.ahoyworld.co.uk/) group. <br /><br />Our specific modification constitutes a [fork](https://en.wikipedia.org/wiki/Fork_(software_development)) on the basis of [`ver.2.77`], edited by the TEHGAM community and in particular by:<ul><li>[mexan](http://www.tehgam.com/memberlist.php?mode=viewprofile&u=2) & [Cleric](http://www.tehgam.com/memberlist.php?mode=viewprofile&u=159) - project co-founders;</li><li>[tym32167](https://github.com/tym32167) - current project lead;</li><li>[ZeRoKoOl](https://github.com/ZeRoKoOl13) - developer;</li><li>[longbow](https://github.com/ussrlongbow/) - developer;</li><li>[KaMeG](https://github.com/KaMeG) & [Tourorist](https://github.com/Tourorist) - Russian localization.</li></ul>
+| Add-ons    | The server doesn't have any required extensions, but at the same time fully supports the following add-ons: <ul><li>[Community Base Addons](http://www.armaholic.com/page.php?id=6231) [`ver.1.0.9.140907`] - the core prerequisite mod required to run all the others;</li><li>[VTS Simple weapon resting](http://www.armaholic.com/page.php?id=20816) [`ver.05`] - allows the use of weapon [bipod](https://en.wikipedia.org/wiki/Bipod)). In-game, this function is available via the `Ctrl + Space` keyboard shortcut;</li><li>[JSRS](http://www.armaholic.com/page.php?id=22150) [`ver.2.2`] - sound modification.</li></ul>
+| [TeamSpeak](http://www.teamspeak.com/) | `213.21.12.135`
+| Monitor    | [![](http://mon.tehgam.com/mon.php?s=3)](http://mon.tehgam.com/?s=3)
+
+> Welcome to Russian War #2. Please, follow our [[rules|RW:-The-rules]] and [etiquette](https://community.bistudio.com/wiki/Guide_to_Online_Etiquette) of the game. Have a pleasant time!
