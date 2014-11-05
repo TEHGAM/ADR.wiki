@@ -5,7 +5,7 @@
 | 2.   | While strongly discouraged, the use of profanities in communication is generally permissible, though only in contextual and non-excessive manner.
 | 3.   | In-game flame wars and trolling are strictly prohibited. Do not provoke or verbally insult fellow players or RW administrators.
 | 4.   | You are not allowed to play with an empty nickname, or one that contains or implies obscene or offensive wordplay. Your nickname is the call sign that other players use to address you in game, and as such has to have easy pronunciation and readability.
-| 5.   | Do not advertise to fellow players any third-party (non-RW) game servers, or recruit them for membership in projects unrelated to TEHGAM.
+| 5.   | Do not advertise to fellow players any third-party (non-RW) game servers, or recruit them for membership in projects unrelated to [TEHGAM](http://tehgam.com/).
 | 6.   | Do not use any third-party programs or hacking techniques that allow for unfair competitive advantage, e.g.:<ul><li>Cheat codes;</li><li>Scripting hacks;</li><li>BattleEye workarounds.</li></ul>
 | 7.   | Do not exploit bugs found in core game or mission-specific loopholes. Instead, please report them to, first and foremost, the server administration (TEHGAM) and then to game developers (BIS) and/or authors of a particular mission.
 | 8.   | Do not ignore voice/text messages from fellow players. Be polite to others and attentive to situation at hand. Ignoring requests from server administration may result in immediate kick and/or ban.
