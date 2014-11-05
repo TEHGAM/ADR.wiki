@@ -1,4 +1,4 @@
-#### Common rules for all Russian War (RW) game servers
+#### Common rules of all Russian War (RW) game servers
 | #    | The rule
 | :--- | :-------
 | 1.   | Do not cause harm to your team, or in any way purposely disturb the normal flow of game, e.g.:<ul><li>Intentional team killing (TK);</li><li>Any kind of disruptive actions targeted against friendly forces;</li><li>Sabotage;</li><li>Aimless use of weapons at spawn point;</li><li>Hijacking of vehicles (sea, air or land) previously occupied by friendlies;</li><li>Use of transport helicopters as personal taxi, assuming there is a shortage at base;</li><li>Off-topic chatter, or flood – broadcasting repetitive voice/text messages in short succession;</li><li>Disclosure of game strategies or any tactical information to opposing team, thus providing an unfair competitive advantage to one of the sides.</li></ul>
