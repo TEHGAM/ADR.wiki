@@ -1,7 +1,7 @@
 To appeal an existing punishment, create a new forum topic in the [Bans](http://www.tehgam.com/viewforum.php?f=55) section. Therein, provide information in accordance with instructions and adhering to the format shown below.
 
 | Field           | Entry
-|:--------------- | :-----
+| :-------------- | :-----
 | 1.Nickname      | The in-game handle under which you played during the time of incident.<ul><li>`e.g.` _Iosif Vosurionovich Tehgam_</li></ul>
 | 2.Your GUID     | To find out your [GUID](https://en.wikipedia.org/wiki/GUID), simply join any ARMA 3 server and type "`#beclient guid`" into chat window. Write down or copy the series of characters shown on screen - that is your GUID.<ul><li>`e.g.` _0be969b86328865bcce09a8a362ba98a_</li></ul>
 | 3.Server        | Name of the [game server](http://mon.tehgam.com/) where you received current ban.<ul><li>`e.g.` _Russian War #6_</li></ul>
