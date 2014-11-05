@@ -12,4 +12,4 @@ To expedite and simplify the review process, only statements compiled using the 
 
 As the post title of your statement use the format akin to "Complaint against [nickname]", pointing out the perpetrator in place of square brackets.<ul><li>`e.g.` _Complaint against Pothunter_</li></ul>
 
-> When reviewing any submitted statements, prior to making its final decision as to the possible punishment (type and extend), TEHGAM administration reserves the right to request additional information, pertaining to the incident, from the applicants and/or their witnesses. Failure to provide such information may result in denial of judgement.
+> When reviewing any submitted statements, prior to making its final decision as to the possible punishment (type and extent), TEHGAM administration reserves the right to request additional information, pertaining to the incident, from the applicants and/or their witnesses. Failure to provide such information may result in denial of judgement.
