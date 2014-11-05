@@ -1,7 +1,7 @@
 To expedite and simplify the review process, only statements compiled using the following format will be accepted by TEHGAM administration. Use this form to [file a complaint](http://www.tehgam.com/viewforum.php?f=60) against a specific player or a group of players about any possible [[rule violations|RW:-The-rules]] that you might have witnessed during play on [Russian War](http://mon.tehgam.com/) (RW) servers.
 
 | Field          | Entry
-|:-------------- | :-----
+| :------------- | :-----
 | 1.Server       | Name of RW server where the specified violation has occurred.<ul><li>`e.g.` _Russian War #1_</li></ul>
 | 2.Nickname     | Your ingame handle under which you played during the time of incident. <ul><li>`e.g.` _[GHOST]Stelz_</li></ul>
 | 3.Witnesses    | Nicknames of other players who can verify your statement, by being witnesses or third party to the incident in question.<ul><li>`e.g.` _ArNaGEdoL_</li></ul>
