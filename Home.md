@@ -16,7 +16,7 @@
 <a href="https://github.com/TEHGAM/RW2/wiki/RW2:-%D0%A1%D0%B2%D0%BE%D0%B4%D0%BA%D0%B0">Сводка</a>
         </dt>
         <dd>
-Общие сведения о сервере. Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vestibulum vitae leo nunc. Mauris nec pellentesque odio, in convallis velit. Phasellus semper nibh nec tempus commodo. Nulla non imperdiet nunc.
+Общие сведения о сервере. Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vestibulum vitae leo nunc. Mauris nec pellentesque odio, in convallis velit.
         </dd>
       </dl>
     </td>
@@ -27,7 +27,7 @@
 <a href="https://github.com/TEHGAM/RW2/wiki/RW2:-Summary">Summary</a>
         </dt>
         <dd>
-General information about the server. Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vestibulum vitae leo nunc. Mauris nec pellentesque odio, in convallis velit. Phasellus semper nibh nec tempus commodo. Nulla non imperdiet nunc.
+General information about the server. Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vestibulum vitae leo nunc. Mauris nec pellentesque odio, in convallis velit.
         </dd>
       </dl>
     </td>
@@ -40,7 +40,7 @@ General information about the server. Lorem ipsum dolor sit amet, consectetur ad
 <a href="https://github.com/TEHGAM/RW2/wiki/RW2:-%D0%98%D1%81%D1%82%D0%BE%D1%80%D0%B8%D1%8F">История</a>
         </dt>
         <dd>
-История разработки миссии.
+История разработки миссии. Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vestibulum vitae leo nunc. Mauris nec pellentesque odio, in convallis velit.
         </dd>
       </dl>
     </td>
@@ -51,7 +51,7 @@ General information about the server. Lorem ipsum dolor sit amet, consectetur ad
 History
         </dt>
         <dd>
-Mission development history.
+Mission development history. Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vestibulum vitae leo nunc. Mauris nec pellentesque odio, in convallis velit.
         </dd>
       </dl>
     </td>
