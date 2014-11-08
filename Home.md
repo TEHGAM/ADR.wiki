@@ -2,7 +2,7 @@
 
 <table>
   <tr>
-    <th>*</th>
+    <th>@</th>
     <th align="left">Русский</th>
     <th align="left">English</th>
   </tr>
