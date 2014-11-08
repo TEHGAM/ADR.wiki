@@ -16,7 +16,7 @@
 <strong>Сводка</strong>
 </a>
 
-- Общие сведения о сервере. Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vestibulum vitae leo nunc. Mauris nec pellentesque odio, in convallis velit.
+- Общие сведения о сервере Russian War #2, его конфигурации, а также об официальной миссии RW2 и её разработчиках.
     </td>
 
     <td valign="top">
