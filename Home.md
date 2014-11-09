@@ -1,5 +1,3 @@
-> Здесь будет вводная страница с данными о содержимом нашей вики.
-
 <table>
 
   <tr>
@@ -78,7 +76,7 @@
 <strong>Complaint</strong>
 </a>
 
-- a complaint form.
+- a request form to make a formal complaint against other RW players breaking the server rules.
     </td>
   </tr>
 
