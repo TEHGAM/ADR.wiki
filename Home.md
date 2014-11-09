@@ -24,7 +24,7 @@
 <strong>Summary</strong>
 </a>
 
-- General information about the server. Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vestibulum vitae leo nunc.
+- General information on the Russian War #2 server, its configuration, as well as the official RW2 mission and its developers.
     </td>
   </tr>
 
