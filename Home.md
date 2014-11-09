@@ -16,7 +16,7 @@
 <strong>Сводка</strong>
 </a>
 
-- Общие сведения о сервере Russian War #2, его конфигурации, а также об официальной миссии RW2 и её разработчиках.
+- общие сведения о сервере Russian War #2, его конфигурации, а также об официальной миссии RW2 и её разработчиках.
     </td>
 
     <td valign="top">
@@ -24,7 +24,7 @@
 <strong>Summary</strong>
 </a>
 
-- General information on the Russian War #2 server, its configuration, as well as the official RW2 mission and its developers.
+- general information on the Russian War #2 server, its configuration, as well as the official RW2 mission and its developers.
     </td>
   </tr>
 
@@ -34,7 +34,7 @@
 <strong>История</strong>
 </a>
 
-- История разработки миссии. Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vestibulum vitae leo nunc. Mauris nec pellentesque odio, in convallis velit.
+- история разработки миссии.
     </td>
 
     <td>
@@ -52,7 +52,7 @@
 <strong>Правила</strong>
 </a>
 
-- Основные правила игровых серверов Russian War (RW).
+- основные правила игровых серверов Russian War (RW).
     </td>
 
     <td valign="top">
@@ -60,7 +60,7 @@
 <strong>The rules</strong>
 </a>
 
-- Common rules for all Russian War (RW) game servers.
+- common rules for all Russian War (RW) game servers.
     </td>
   </tr>
 
@@ -70,7 +70,7 @@
 <strong>Жалоба</strong>
 </a>
 
-- Анкета для подачи жалобы.
+- анкета для подачи жалобы.
     </td>
 
     <td valign="top">
@@ -78,7 +78,7 @@
 <strong>Complaint</strong>
 </a>
 
-- A complaint form.
+- a complaint form.
     </td>
   </tr>
 
@@ -88,7 +88,7 @@
 <strong>Обжалование</strong>
 </a>
 
-- Анкета для обжалования наказания.
+- анкета для обжалования наказания.
     </td>
 
     <td valign="top">
@@ -96,7 +96,7 @@
 <strong>Appeal</strong>
 </a>
 
-- An appeal form.
+- an appeal form.
     </td>
   </tr>
 
