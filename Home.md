@@ -86,7 +86,7 @@
 <strong>Обжалование</strong>
 </a>
 
-- на то случай если вы имеете несчастье попасть под административную кувалду, пользуйтесь данной анкетой чтобы обжаловать своё наказание.
+- на то случай если вы будете иметь несчастье оказаться под административной кувалдой, пользуйтесь данной анкетой чтобы обжаловать ваше наказание.
     </td>
 
     <td valign="top">
@@ -94,7 +94,7 @@
 <strong>Appeal</strong>
 </a>
 
-- if you have the misfortune of finding yourself on the receiving end of a banhammer, use this form to appeal your punishment.
+- in case you'll have the misfortune of finding yourself on the receiving end of a banhammer, use this form to appeal your punishment.
     </td>
   </tr>
 
