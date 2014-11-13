@@ -32,7 +32,7 @@
 <strong>История</strong>
 </a>
 
-- история разработки миссии.
+- история разработки официальной миссии сервера RW2.
     </td>
 
     <td>
@@ -50,7 +50,7 @@
 <strong>Правила</strong>
 </a>
 
-- основные правила игровых серверов Russian War (RW).
+- основные правила поведения для игроков на Russian War (RW) и других игровых серверах аффилированных с порталом TEHGAM.
     </td>
 
     <td valign="top">
@@ -58,7 +58,7 @@
 <strong>The rules</strong>
 </a>
 
-- common rules for all Russian War (RW) game servers.
+- common rules of conduct for players on Russian War (RW) and other game servers affiliated with TEHGAM portal.
     </td>
   </tr>
 
@@ -68,7 +68,7 @@
 <strong>Жалоба</strong>
 </a>
 
-- анкета для подачи жалобы.
+- анкета предназначенная для подачи формальных жалоб на других игроков RW, которые были замечены за нарушением правил сервера.
     </td>
 
     <td valign="top">
@@ -76,7 +76,7 @@
 <strong>Complaint</strong>
 </a>
 
-- a request form to make a formal complaint against other RW players breaking the server rules.
+- a request form meant for formal complaints against other RW players who get caught breaking the server rules.
     </td>
   </tr>
 
@@ -86,7 +86,7 @@
 <strong>Обжалование</strong>
 </a>
 
-- анкета для обжалования наказания.
+- на то случай если вы имеете несчастье попасть под административную кувалду, пользуйтесь данной анкетой чтобы обжаловать своё наказание.
     </td>
 
     <td valign="top">
@@ -94,7 +94,7 @@
 <strong>Appeal</strong>
 </a>
 
-- an appeal form.
+- if you have the misfortune of finding yourself on the receiving end of a banhammer, use this form to appeal your punishment.
     </td>
   </tr>
 
