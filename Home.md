@@ -50,7 +50,7 @@
 <strong>Правила</strong>
 </a>
 
-- основные правила поведения для игроков на Russian War и других игровых серверах аффилированных с <abbr title="tehgam.com - игровой портал">TEHGAM</abbr>.
+- основные правила поведения для игроков на <abbr title="Russian War">RW</abbr> и других игровых серверах аффилированных с <abbr title="tehgam.com - игровой портал">TEHGAM</abbr>.
     </td>
 
     <td valign="top">
@@ -58,7 +58,7 @@
 <strong>The rules</strong>
 </a>
 
-- common rules of conduct for players on Russian War and other game servers affiliated with <abbr title="tehgam.com - game portal">TEHGAM</abbr>.
+- common rules of conduct for players on <abbr title="Russian War">RW</abbr> and other game servers affiliated with <abbr title="tehgam.com - game portal">TEHGAM</abbr>.
     </td>
   </tr>
 
@@ -68,7 +68,7 @@
 <strong>Жалоба</strong>
 </a>
 
-- анкета предназначенная для подачи формальных жалоб на других игроков <abbr title="Russian War">RW</abbr>, которые были замечены за нарушением правил сервера.
+- анкета предназначенная для подачи формальных жалоб на других игроков, амеченных за нарушением правил сервера.
     </td>
 
     <td valign="top">
@@ -76,7 +76,7 @@
 <strong>Complaint</strong>
 </a>
 
-- a request form meant for formal complaints against other <abbr title="Russian War">RW</abbr> players who get caught breaking the server rules.
+- a request form meant for formal complaints against other players who get caught breaking the server rules.
     </td>
   </tr>
 
