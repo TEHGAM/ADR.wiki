@@ -14,7 +14,7 @@
 <strong>Сводка</strong>
 </a>
 
-- общие сведения о сервере Russian War #2, его конфигурации, а также об официальной миссии RW2 и её разработчиках.
+- общие сведения о сервере, его конфигурации, а также об официальной миссии <abbr title="Russian War №2">RW2</abbr> и её разработчиках.
     </td>
 
     <td valign="top">
@@ -22,7 +22,7 @@
 <strong>Summary</strong>
 </a>
 
-- general information on the Russian War #2 server, its configuration, as well as the official RW2 mission and its developers.
+- general information about the server, its configuration, as well as the official <abbr title="Russian War #2">RW2</abbr> mission and its developers.
     </td>
   </tr>
 
@@ -32,7 +32,7 @@
 <strong>История</strong>
 </a>
 
-- история разработки официальной миссии сервера RW2.
+- история разработки официальной миссии сервера.
     </td>
 
     <td>
@@ -50,7 +50,7 @@
 <strong>Правила</strong>
 </a>
 
-- основные правила поведения для игроков на Russian War (RW) и других игровых серверах аффилированных с порталом TEHGAM.
+- основные правила поведения для игроков на Russian War и других игровых серверах аффилированных с порталом <abbr title="tehgam.com - игровой портал">TEHGAM</abbr>.
     </td>
 
     <td valign="top">
@@ -58,7 +58,7 @@
 <strong>The rules</strong>
 </a>
 
-- common rules of conduct for players on Russian War (RW) and other game servers affiliated with TEHGAM portal.
+- common rules of conduct for players on Russian War and other game servers affiliated with <abbr title="tehgam.com - game portal">TEHGAM</abbr>.
     </td>
   </tr>
 
@@ -68,7 +68,7 @@
 <strong>Жалоба</strong>
 </a>
 
-- анкета предназначенная для подачи формальных жалоб на других игроков RW, которые были замечены за нарушением правил сервера.
+- анкета предназначенная для подачи формальных жалоб на других игроков <abbr title="Russian War">RW</abbr>, которые были замечены за нарушением правил сервера.
     </td>
 
     <td valign="top">
@@ -76,7 +76,7 @@
 <strong>Complaint</strong>
 </a>
 
-- a request form meant for formal complaints against other RW players who get caught breaking the server rules.
+- a request form meant for formal complaints against other <abbr title="Russian War">RW</abbr> players who get caught breaking the server rules.
     </td>
   </tr>
 
