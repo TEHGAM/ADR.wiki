@@ -8,4 +8,4 @@
 | [TeamSpeak](http://www.teamspeak.com/) | `213.21.12.135`
 | Monitor    | [![](http://mon.tehgam.com/mon.php?s=3)](http://mon.tehgam.com/?s=3)
 
-> Welcome to Russian War #2. Please, follow our [[rules|RW:-The-rules]] and [etiquette](https://community.bistudio.com/wiki/Guide_to_Online_Etiquette) of the game. Have a pleasant time!
+> Welcome to <abbr title="Russian War #2">RW2</abbr>. Please, follow our [[rules|RW:-The-rules]] and [etiquette](https://community.bistudio.com/wiki/Guide_to_Online_Etiquette) of the game.<br />Have a pleasant time!
