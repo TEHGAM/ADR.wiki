@@ -50,7 +50,7 @@
 <strong>Правила</strong>
 </a>
 
-- основные правила поведения для игроков на <abbr title="Russian War">RW</abbr> и других игровых серверах аффилированных с <abbr title="tehgam.com - игровой портал">TEHGAM</abbr>.
+- основные правила поведения для игроков на <abbr title="Russian War">RW</abbr> и других игровых серверах аффилированных с нашим проектом.
     </td>
 
     <td valign="top">
@@ -58,7 +58,7 @@
 <strong>The rules</strong>
 </a>
 
-- common rules of conduct for players on <abbr title="Russian War">RW</abbr> and other game servers affiliated with <abbr title="tehgam.com - game portal">TEHGAM</abbr>.
+- common rules of conduct for players on <abbr title="Russian War">RW</abbr> and other game servers affiliated with our project.
     </td>
   </tr>
 
@@ -95,6 +95,54 @@
 </a>
 
 - in case you'll have the misfortune of finding yourself on the receiving end of a banhammer, use this form to appeal your punishment.
+    </td>
+  </tr>
+
+  <tr>
+    <td rowspan="2" align="center">
+<img src="https://raw.githubusercontent.com/Tourorist/TPS/master/cc.png" height="16" width="16">
+    </td>
+
+    <td valign="top">
+<a href="http://creativecommons.org/licenses/by/2.0/deed.ru">
+<strong>Атрибуция</strong>
+</a>
+
+- ресурсы данной вики подготовил и организовал <abbr title="от словослияния англ. Tourist и Terrorist">Tourorist</abbr> для <abbr title="tehgam.com - игровой портал">TEHGAM</abbr>, на основе материалов от:
+    </td>
+
+    <td valign="top">
+<a href="http://creativecommons.org/licenses/by/2.0/deed.en">
+<strong>Attribution</strong>
+</a>
+
+- resources of this wiki were prepared and organized by <abbr title="a portmanteau of Tourist and Terrorist">Tourorist</abbr> for <abbr title="tehgam.com - game portal">TEHGAM</abbr>, based on the materials by:
+    </td>
+  <tr>
+    <td colspan="2" align="center">
+
+<a href="http://www.tehgam.com/memberlist.php?mode=viewprofile&u=66">
+<strong>[K]STELS</strong>
+</a>
+
+<small>&nbsp;&#8226;&nbsp;</small>
+
+<a href="http://www.tehgam.com/memberlist.php?mode=viewprofile&u=129">
+<strong>Rusler86</strong>
+</a>
+
+<small>&nbsp;&#8226;&nbsp;</small>
+
+<a href="https://github.com/tym32167">
+<strong>tym32167</strong>
+</a>
+
+<small>&nbsp;&#8226;&nbsp;</small>
+
+<a href="https://github.com/vosur">
+<strong>vosur</strong>
+</a>
+
     </td>
   </tr>
 
