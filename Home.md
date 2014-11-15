@@ -38,7 +38,7 @@
     <td>
 <strong>History</strong>
 
-- Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vestibulum vitae leo nunc. Mauris nec pellentesque odio, in convallis velit.
+- development history of the official server mission.
     </td>
   </tr>
 
