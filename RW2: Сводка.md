@@ -8,4 +8,4 @@
 | [TeamSpeak](http://www.teamspeak.com/) | `213.21.12.135`
 | Монитор  | [![](http://mon.tehgam.com/mon.php?s=3)](http://mon.tehgam.com/?s=3)
 
-> Добро пожаловать на <abbr title="Russian War №2">RW2</abbr>. Пожалуйста, соблюдайте наши [[правила|RW:-Правила]] и [этикет](http://tehgam.com/viewtopic.php?f=11&t=6) игры.<br />Приятного времяпровождения!
+> Добро пожаловать на <abbr title="Russian War №2">RW2</abbr>.<br />Пожалуйста, соблюдайте наши [[правила|RW:-Правила]] и [этикет](http://tehgam.com/viewtopic.php?f=11&t=6) игры.<br />Приятного времяпровождения!
