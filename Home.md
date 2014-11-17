@@ -108,7 +108,7 @@
 <strong>Атрибуция</strong>
 </a>
 
-- ресурсы данной вики подготовил и организовал <abbr title="от словослияния англ. Tourist и Terrorist">Tourorist</abbr> для <abbr title="tehgam.com - игровой портал">TEHGAM</abbr>, на основе материалов от:
+- ресурсы данной вики подготовил и организовал <abbr title="от словослияния англ. Tourist и Terrorist">Tourorist</abbr> для <abbr title="tehgam.com - игровой портал">TEHGAM</abbr> сообщества, на основе материалов от:
     </td>
 
     <td valign="top">
@@ -116,7 +116,7 @@
 <strong>Attribution</strong>
 </a>
 
-- resources of this wiki were prepared and organized by <abbr title="a portmanteau of Tourist and Terrorist">Tourorist</abbr> for <abbr title="tehgam.com - game portal">TEHGAM</abbr>, based on the materials by:
+- resources of this wiki were prepared and organized by <abbr title="a portmanteau of Tourist and Terrorist">Tourorist</abbr> for <abbr title="tehgam.com - game portal">TEHGAM</abbr> community, based on the materials by:
     </td>
   <tr>
     <td colspan="2" align="center">
