@@ -38,7 +38,7 @@
     <td>
 <strong>History</strong>
 
-- development history of the official server mission.
+- development history of the server's official mission.
     </td>
   </tr>
 
@@ -86,7 +86,7 @@
 <strong>Обжалование</strong>
 </a>
 
-- на то случай если вы будете иметь несчастье оказаться под административной кувалдой, пользуйтесь данной анкетой чтобы обжаловать ваше наказание.
+- как только оправитесь от удара административной кувалдой, пользуйтесь данной анкетой чтобы обжаловать свое наказание.
     </td>
 
     <td valign="top">
