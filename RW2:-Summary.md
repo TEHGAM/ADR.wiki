@@ -1,4 +1,3 @@
-#### General information about the server
 | Name       | Russian War #2 (www.tehgam.com)
 | :--------- | :------------------------------
 | IP address | `213.21.12.135:2302`
