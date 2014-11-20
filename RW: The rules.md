@@ -1,4 +1,4 @@
-The following eleven points outline the rules of conduct expected and required from all participating players on <abbr title="Russian War">RW</abbr> and other affiliate game servers, under the umbrella of [TEHGAM](http://www.tehgam.com/) project.
+The following eleven points outline the common rules of conduct expected and required from all participating players on <abbr title="Russian War">RW</abbr> and related game servers, under the umbrella of [TEHGAM](http://www.tehgam.com/).
 
 | #    | The rule
 | :--- | :-------
