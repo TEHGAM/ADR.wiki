@@ -1,6 +1,6 @@
 :beginner:&nbsp;&nbsp;**[[Вики / Wiki|Home]]**
 #####По-русски
-* **По RW2**
+* **Об RW2**
   * [[Сводка|https://github.com/TEHGAM/RW2/wiki/RW2: Сводка]]
   * [[История|https://github.com/TEHGAM/RW2/wiki/RW2:-%D0%98%D1%81%D1%82%D0%BE%D1%80%D0%B8%D1%8F]]
 * **Общие**
