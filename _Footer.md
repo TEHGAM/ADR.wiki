@@ -6,15 +6,12 @@
 
 <a href="http://creativecommons.org/licenses/by/2.0/deed.en">
   <img src="https://raw.githubusercontent.com/Tourorist/TPS/master/cc.png" alt="Attribution" width="12" height="12" border="0">
-</a> <abbr title="a portmanteau of Tourist and Terrorist">Tourorist</abbr> for **[TEHGAM](http://www.tehgam.com/)** community, based on the work of&nbsp;
+</a> <abbr title="a portmanteau of Tourist and Terrorist">Tourorist</abbr> for **[TEHGAM](http://www.tehgam.com/)** community, based on the work of&nbsp;&nbsp;:see_no_evil:
 <a href="http://www.tehgam.com/memberlist.php?mode=viewprofile&u=66">
-STELS
-</a>
-&nbsp;&#8226;&nbsp;
+<sub>STELS</sub></a>
+&nbsp;:hear_no_evil:
 <a href="https://github.com/tym32167">
-tym32167
-</a>
-&nbsp;&#8226;&nbsp;
+<sub>tym32167</sub></a>
+&nbsp;:speak_no_evil:
 <a href="https://github.com/vosur">
-vosur
-</a>
+<sub>vosur</sub></a>
