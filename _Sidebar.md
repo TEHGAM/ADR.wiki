@@ -1,4 +1,4 @@
-:beginner:&nbsp;&nbsp;**[[Вики / Wiki|Home]]**
+:beginner:&nbsp;**[[Вики / Wiki|Home]]**
 #####По-русски
 * **<abbr title="Russian War №2">RW2</abbr>**
   * [[Сводка|https://github.com/TEHGAM/RW2/wiki/RW2: Сводка]]
