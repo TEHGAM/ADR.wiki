@@ -14,7 +14,7 @@
 <strong>Сводка</strong>
 </a>
 
-- общие сведения о сервере, его конфигурации, а также об официальной миссии <abbr title="Russian War №2">RW2</abbr> и её разработчиках.
+ — общие сведения о сервере, его конфигурации, а также об официальной миссии <abbr title="Russian War №2">RW2</abbr> и её разработчиках.
     </td>
 
     <td valign="top">
@@ -22,7 +22,7 @@
 <strong>Summary</strong>
 </a>
 
-- general information about the server, its configuration, as well as the official <abbr title="Russian War #2">RW2</abbr> mission and its developers.
+ — general information about the server, its configuration, as well as the official <abbr title="Russian War #2">RW2</abbr> mission and its developers.
     </td>
   </tr>
 
@@ -32,13 +32,13 @@
 <strong>История</strong>
 </a>
 
-- история разработки официальной миссии сервера.
+ — история разработки официальной миссии сервера.
     </td>
 
     <td>
 <strong>History</strong>
 
-- development history of the server's official mission.
+ — development history of the server's official mission.
     </td>
   </tr>
 
@@ -50,7 +50,7 @@
 <strong>Правила</strong>
 </a>
 
-- основные правила поведения для игроков на <abbr title="Russian War">RW</abbr> и других аффилированных игровых серверах проекта.
+ — основные правила поведения для игроков на <abbr title="Russian War">RW</abbr> и других аффилированных игровых серверах проекта.
     </td>
 
     <td valign="top">
@@ -58,7 +58,7 @@
 <strong>The rules</strong>
 </a>
 
-- common rules of conduct for players on <abbr title="Russian War">RW</abbr> and other game servers affiliated with our project.
+ — common rules of conduct for players on <abbr title="Russian War">RW</abbr> and other game servers affiliated with our project.
     </td>
   </tr>
 
@@ -68,7 +68,7 @@
 <strong>Жалоба</strong>
 </a>
 
-- анкета для подачи формальных жалоб на других игроков, замеченных за нарушением правил сервера.
+ — анкета для подачи формальных жалоб на других игроков, замеченных за нарушением правил сервера.
     </td>
 
     <td valign="top">
@@ -76,7 +76,7 @@
 <strong>Complaint</strong>
 </a>
 
-- a request form meant for formal complaints against other players who get caught breaking the server rules.
+ — a request form meant for formal complaints against other players who get caught breaking the server rules.
     </td>
   </tr>
 
@@ -86,7 +86,7 @@
 <strong>Обжалование</strong>
 </a>
 
-- как только оправитесь от удара административной кувалдой, пользуйтесь этой анкетой чтобы обжаловать наказание.
+ — как только оправитесь от удара административной кувалдой, пользуйтесь этой анкетой чтобы обжаловать наказание.
     </td>
 
     <td valign="top">
@@ -94,7 +94,7 @@
 <strong>Appeal</strong>
 </a>
 
-- in case you'll have the misfortune of finding yourself on the receiving end of a banhammer, use this form to appeal your punishment.
+ — in case you'll have the misfortune of finding yourself on the receiving end of a banhammer, use this form to appeal your punishment.
     </td>
   </tr>
 
