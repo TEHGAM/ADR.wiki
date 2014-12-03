@@ -16,7 +16,7 @@
   <tr>
     <td scope="rowgroup" rowspan="3"><code>RW#</code></td>
     <td valign="top"><a href="/TEHGAM/RW2/wiki/RW:-Правила"><strong>Правила</strong></a>&nbsp;– основные правила поведения для игроков на <abbr title="Russian War">RW</abbr> и других аффилированных игровых серверах проекта.</td>
-    <td valign="top"><a href="/TEHGAM/RW2/wiki/RW:-The-rules"><strong>The rules</strong></a>&nbsp;– common rules of conduct for players on <abbr title="Russian War">RW</abbr> and other game servers affiliated with our project.</td>
+    <td valign="top"><a href="/TEHGAM/RW2/wiki/RW:-Rules"><strong>Rules</strong></a>&nbsp;– common rules of conduct for players on <abbr title="Russian War">RW</abbr> and other game servers affiliated with our project.</td>
   </tr>
   <tr>
     <td valign="top"><a href="/TEHGAM/RW2/wiki/Анкета:-Жалоба"><strong>Жалоба</strong></a>&nbsp;– анкета для подачи формальных жалоб на других игроков, замеченных за нарушением правил сервера.</td>
