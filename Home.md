@@ -1,6 +1,6 @@
 <table>
   <caption>
-    <a href="/michail-nikolaev/task-force-arma-3-radio"><img src="https://raw.githubusercontent.com/Tourorist/TPS/39a71485949d209ae03a1a79241eb6843671cd95/rw2/narram_tg.jpg" alt="HTML tutorial" style="width:42px;height:42px;border:0"></a>
+    <a href="/TEHGAM/RW2/wiki"><img src="https://raw.githubusercontent.com/Tourorist/TPS/39a71485949d209ae03a1a79241eb6843671cd95/rw2/narram_tg.jpg" alt="RW2: Wiki / Вики" style="width:42px;height:42px;border:0"></a>
   </caption>
   <tr>
     <th scope="col">@</th>
