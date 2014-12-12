@@ -1,6 +1,6 @@
 <table>
   <caption>
-    <a href="/TEHGAM/RW2/wiki"><img src="https://raw.githubusercontent.com/Tourorist/TPS/39a71485949d209ae03a1a79241eb6843671cd95/rw2/narram_tg.jpg" alt="RW#: Wiki / Вики"></a>
+    <a href="/TEHGAM/RW2/wiki"><img src="https://raw.githubusercontent.com/Tourorist/TPS/master/rw2/narram_tg.jpg" alt="RW#: Wiki / Вики"></a>
   </caption>
   <tr>
     <th scope="col">@</th>
