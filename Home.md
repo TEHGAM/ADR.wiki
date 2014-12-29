@@ -14,7 +14,7 @@
   </tr>
   <tr valign="top">
     <td><a href="/TEHGAM/RW2/wiki/RW2:-История"><strong>История</strong></a>&nbsp;– история разработки официальной миссии сервера.</td>
-    <td><strong>History</strong>&nbsp;– development history of the server's official mission.</td>
+    <td><a href="/TEHGAM/RW2/wiki/RW2:-History"><strong>History</strong></a>&nbsp;– development history of the server's official mission.</td>
   </tr>
   <tr>
     <td scope="rowgroup" rowspan="3"><code>RW#</code></td>
