@@ -38,3 +38,12 @@ Updated script gear and equipment (VAS) to [ ver.2.6 ]. (fixed <a href="/PR9INIC
 </table>
 
 ####Previous Editions
+Here you can find information on past releases. The list is sorted in reverse chronological order.
+<table>
+<thead>
+    <tr>
+      <th width="20%" align="left">Version</th>
+      <th width="80%" align="right">Changes</th>
+    </tr>
+  </thead>
+</table>
