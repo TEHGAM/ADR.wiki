@@ -29,20 +29,23 @@ The document represents information available from the [tape change]
   </tbody>
 </table>
 
-####Previous Editions
-Here you can find information on past releases. The list is sorted in reverse chronological order.
+<h3>Previous Editions</h3>
+<p>Here you can find information on past releases. The list is sorted in reverse chronological order.</p>
 <table>
-<thead>
+  <thead>
     <tr>
-      <th width="20%" align="left">Version</th>
-      <th width="80%" align="right">&nbsp;&nbsp;&nbsp;Changes</th>
+      <th align="left">Version</th>
+      <th align="left">&nbsp;&nbsp;&nbsp;Changes</th>
     </tr>
-</thead>
+  </thead>
   <tbody>
     <tr>
-      <td align="left" valign="top"><code>[3.3]</code></td>
-    <td align="left" valign="top">
+      <td>[<code>3.3</code>]</td>
+      <td>
+        <ul>
 <li>Added three helicopters from the new official DLC</li>
 <li>Moved boxes of weapons and equipment in the terminal</li>
-</td>
-</table>
+<li>Add Library <a href="http://www.rtdynamics.com/">RotorLib</a> in the server.</li>
+        </ul>
+      </td>
+    </tr>
