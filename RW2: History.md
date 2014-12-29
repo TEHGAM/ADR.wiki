@@ -11,23 +11,15 @@ The document represents information available from the [tape change]
     <tr>
       <td valign="top">
         <ul>
-          <li>
-Expanded safety zone of base (fixed <a href="/Noart537">Noart</a>).
-          </li>
-          <li>
-The number of crew members and passengers now displays correctly (fixed <a href="/PR9INICHEK">PR9INICHEK</a>).
-          </li>
-          <li>
-Added a ban on the capture hook boxes with weapons and equipment. (fixed <a href="/PR9INICHEK">PR9INICHEK</a>)
-          </li>
-           <li>
-Updated script gear and equipment (VAS) to [ ver.2.6 ]. (fixed <a href="/PR9INICHEK">PR9INICHEK</a>)
-          </li>
+<li>Expanded safety zone of base (fixed <a href="/Noart537">Noart</a>).</li>
+<li>The number of crew members and passengers now displays correctly (fixed <a href="/PR9INICHEK">PR9INICHEK</a>).</li>
+<li>Added a ban on the capture hook boxes with weapons and equipment. (fixed <a href="/PR9INICHEK">PR9INICHEK</a>).</li>
+<li>Updated script gear and equipment (VAS) to [ ver.2.6 ]. (fixed <a href="/PR9INICHEK">PR9INICHEK</a>)</li>
         </ul>
-</td>
+   </td>
       <td align="right" valign="top">
         <dl>
-           <dd>The current version<br>[<code>3.4</code>]</dd>
+          <dd>The current version<br>[<code>3.4</code>]</dd>
           <dd>Date&nbsp;updates<br>17 November 2014</dd>
           <dd>The author assembly<br><a href="/tym32167">tym32167</a></dd>
           <dd>Logging<br><a href="/Tourorist">Tourorist</a></dd>
@@ -49,4 +41,7 @@ Here you can find information on past releases. The list is sorted in reverse ch
   <tbody>
     <tr>
       <td align="left"><code>[3.3]</code></td>
+    <td> align="left">
+<li>Added three helicopters from the new official DLC</li>
+<li>Moved boxes of weapons and equipment in the terminal</li>
 </table>
