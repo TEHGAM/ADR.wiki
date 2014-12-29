@@ -34,14 +34,14 @@ Here you can find information on past releases. The list is sorted in reverse ch
 <table>
 <thead>
     <tr>
-      <th width="25%" align="center">Version</th>
-      <th width="75%" align="left">&nbsp;&nbsp;&nbsp;Changes</th>
+      <th width="20%" align="center">Version</th>
+      <th width="80%" align="left">&nbsp;&nbsp;&nbsp;Changes</th>
     </tr>
-  </thead>
+</thead>
   <tbody>
     <tr>
-      <td align="left"><code>[3.3]</code></td>
-    <td> align="left">
+      <td align="left" valign="top"><code>[3.3]</code></td>
+    <td> align="left" valign="top">
 <li>Added three helicopters from the new official DLC</li>
 <li>Moved boxes of weapons and equipment in the terminal</li>
 </table>
