@@ -3,4 +3,4 @@ The document represents information available from the [tape change]
 
 | &nbsp;&nbsp;&nbsp;Changes   | in&nbsp;the release&nbsp;&nbsp;&nbsp; |
 | :-------------------------- | -------------------------------: |
-| <ul><li>Expanded safety zone of base (fixed <a href="/Noart537">Noart</a>).</li><li>The number of crew members and passengers now displays correctly (fixed <a href="/PR9INICHEK">PR9INICHEK</a>.</li><li>Added a ban on the capture hook boxes with weapons and equipment.</li><li>Updated script gear and equipment (VAS) to [ ver.2.6 ].</li></ul>
+| <ul><li>Expanded safety zone of base (fixed <a href="/Noart537">Noart</a>).</li><li>The number of crew members and passengers now displays correctly (fixed <a href="/PR9INICHEK">PR9INICHEK</a>).</li><li>Added a ban on the capture hook boxes with weapons and equipment.</li><li>Updated script gear and equipment (VAS) to [ ver.2.6 ].</li></ul>
