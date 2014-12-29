@@ -4,7 +4,7 @@ The document represents information available from the [tape change]
   <thead>
     <tr>
       <th width="75%" align="left">&nbsp;&nbsp;&nbsp;Changes</th>
-      <th width="25%" align="right">in&nbsp;the release&nbsp;&nbsp;</th>
+      <th width="25%" align="right">In&nbsp;the release&nbsp;&nbsp;</th>
     </tr>
   </thead>
   <tbody>
