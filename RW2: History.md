@@ -46,4 +46,7 @@ Here you can find information on past releases. The list is sorted in reverse ch
       <th width="80%" align="left">&nbsp;&nbsp;&nbsp;Changes</th>
     </tr>
   </thead>
+  <tbody>
+    <tr>
+      <td align="left"><code>[3.3]</code></td>
 </table>
