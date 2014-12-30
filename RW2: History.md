@@ -115,3 +115,11 @@ The document represents information available from the [tape change]
      </ul>
   </td>
 </tr>
+<tr>
+<td>[<code>2.0.1</code>]</td>
+  <td>
+     <ul>
+<li>Updated script Revival [<code>ver.0.9.8</code>]</li>
+     </ul>
+  </td>
+</tr>
