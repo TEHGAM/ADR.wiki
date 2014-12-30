@@ -194,3 +194,11 @@ The document represents information available from the [tape change]
      </ul>
   </td>
 </tr>
+<tr>
+<td>[<code>1.6</code>]</td>
+  <td>
+     <ul>
+<li>Added Arsenal through<i>(in)</i> boxes with weapons and equipment.</li>
+     </ul>
+  </td>
+</tr>
