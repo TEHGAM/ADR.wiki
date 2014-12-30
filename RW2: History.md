@@ -180,7 +180,7 @@ The document represents information available from the [tape change]
   <td>
      <ul>
 <li>Increased the number of opponents (AI) in the ranks of the  defenders of the main mission during its capture and defense.</li>
-<li>Changed the probability occurrence of a minefield for the radio tower on the main mission from 50% to 80%</li>
+<li>Changed the probability occurrence of a minefield for the radio tower on the main mission from 50% to 80%.</li>
 <li>Menu squad available everywhere.</li>
      </ul>
   </td>
@@ -190,7 +190,6 @@ The document represents information available from the [tape change]
   <td>
      <ul>
 <li>Now the terminal UAV is available only to an operator UAV.</li>
-<li>Changed the probability occurrence of a minefield for the radio tower on the main mission from 50% to 80%</li>
 <li>Increased height respawn for Greyhawk from 0.5m to 0.8m (Y-axis).</li>
      </ul>
   </td>
