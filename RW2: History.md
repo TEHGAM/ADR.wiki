@@ -180,7 +180,7 @@ The document represents information available from the [tape change]
   <td>
      <ul>
 <li>Increased the number of opponents (AI) in the ranks of the  defenders of the main mission during its capture and defense.</li>
-<li>Changed the probability occurrence of a minefield for the radio tower on the main mission from 50% to 80%.</li>
+<li>Changed the probability occurrence of a minefield for the radio tower on the main mission from 50% to 90%.</li>
 <li>Menu squad available everywhere.</li>
      </ul>
   </td>
@@ -207,6 +207,32 @@ The document represents information available from the [tape change]
   <td>
      <ul>
 <li>A number of fixes from <a href="/AlNazir">Al Nazir</a>.</li>
+     </ul>
+  </td>
+</tr>
+<tr>
+<td>[<code>1.5.2</code>]</td>
+  <td>
+     <ul>
+<li>Added defense after capturing mission.</li>
+<li>The time defense of the mission has been increased to 15 min (+random 1-10 min).</li>
+     </ul>
+  </td>
+</tr>
+<tr>
+<td>[<code>1.5.1</code>]</td>
+  <td>
+     <ul>
+<li>A number of fixes from <a href="/vosur">vosur</a>.</li>
+<li>Added menu group. Change the squad is possible only on the base.</li>
+     </ul>
+  </td>
+</tr>
+<tr>
+<td>[<code>1.5</code>]</td>
+  <td>
+     <ul>
+<li>Script revival replaced <a href="http://www.armaholic.com/page.php?id=18955">=BTC=_revive</a></li>
      </ul>
   </td>
 </tr>
