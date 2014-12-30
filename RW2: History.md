@@ -119,7 +119,19 @@ The document represents information available from the [tape change]
 <td>[<code>2.0.1</code>]</td>
   <td>
      <ul>
-<li>Updated script Revival [<code>ver.0.9.8</code>]</li>
+<li>Updated script Revival [<code>ver.0.98</code>]</li>
+     </ul>
+  </td>
+</tr>
+<tr>
+<td>[<code>2.0.1</code>]</td>
+  <td>
+     <ul>
+<li>Many changes in the scripts in connection with the upgrade <a href="http://www.ahoyworld.co.uk/topic/726-aw-invade-annex-changelog-and-download/">Invade &amp; Annex</a> to the new version  [<code>ver.2.77</code>]
+<ul><li>Now, most of side mission, their execution requires direct contact with the main object reference. For example, the capture of intelligence, by downloading information from the found laptop. <i>This makes it impossible the remote destruction of the object.</i></li>
+<li>Optimization of background processes to reduce timing errors and increase the stability of the mission.</li></ul></li>
+<li>Added a few "Dirty hacks" from third-party developers. Is expected to increase FPS of most the players (~ 25%)</li>
+<li>Added scripts <a href="https://en.wikipedia.org/wiki/Garbage_collection_(computer_science)"><i>garbage collection (GC)</i></a>. Is expected to increase performance by removing unnecessary objects.</li>
      </ul>
   </td>
 </tr>
