@@ -13,8 +13,8 @@ The document represents information available from the [tape change]
         <ul>
 <li>Expanded safety zone of base (fixed <a href="/Noart537">Noart</a>).</li>
 <li>The number of crew members and passengers now displays correctly (fixed <a href="/PR9INICHEK">PR9INICHEK</a>).</li>
-<li>Added a ban on the capture hook boxes with weapons and equipment. (fixed <a href="/PR9INICHEK">PR9INICHEK</a>).</li>
-<li>Updated script gear and equipment (VAS) to [ ver.2.6 ]. (fixed <a href="/PR9INICHEK">PR9INICHEK</a>)</li>
+<li>Added a ban on the capture hook boxes with weapons and equipment (fixed <a href="/PR9INICHEK">PR9INICHEK</a>).</li>
+<li>Updated script gear and equipment (VAS) to [ ver.2.6 ] (fixed <a href="/PR9INICHEK">PR9INICHEK</a>).</li>
         </ul>
    </td>
       <td align="right" valign="top">
@@ -43,8 +43,8 @@ The document represents information available from the [tape change]
       <td>[<code>3.3</code>]</td>
       <td>
         <ul>
-<li>Added three helicopters from the new official DLC</li>
-<li>Moved boxes of weapons and equipment in the terminal</li>
+<li>Added three helicopters from the new official DLC.</li>
+<li>Moved boxes of weapons and equipment in the terminal.</li>
 <li>Add Library <a href="http://www.rtdynamics.com/">RotorLib</a> in the server.</li>
         </ul>
       </td>
@@ -53,7 +53,7 @@ The document represents information available from the [tape change]
       <td>[<code>3.2.1</code>]</td>
       <td>
         <ul>
-<li>Simplification of text messages mission</li>
+<li>Simplification of text messages mission.</li>
 <li>Renamed side mission "Puskoviki" more intuitive version of "air defense system" (an offer from Sky).</li>
 <li>Corrected errors in formatting reports of revival an respawn (noticed <a href="http://www.tehgam.com/viewtopic.php?p=10783#p10783">Noart</a>).</li>
         </ul>
@@ -63,9 +63,9 @@ The document represents information available from the [tape change]
 <td>[<code>3.2</code>]</td>
   <td>
      <ul>
-<li>Added a script of the <a href="http://www.armaholic.com/page.php?id=27039">indication purposes</a> for military equipment (added <a href="/ussrlongbow">Longbow</a>)</li>
+<li>Added a script of the <a href="http://www.armaholic.com/page.php?id=27039">indication purposes</a> for military equipment (added <a href="/ussrlongbow">Longbow</a>).</li>
 <li>Disabled mortar ballistic computer.</li>
-<li>Replacement combat helicopter on the transport helicopter (Hellcat)./<i>Replacing combat modifications to the transport modification.</i></li>
+<li>Replacement combat helicopter on the transport helicopter (Hellcat). <i>/alternative/ Replacing combat modifications to the transport modification.</i></li>
      </ul>
   </td>
 </tr>
@@ -73,7 +73,7 @@ The document represents information available from the [tape change]
 <td>[<code>3.1.1</code>]</td>
   <td>
      <ul>
-<li>Added combat helicopter <b>Hellcat</b></li>
+<li>Added combat helicopter Hellcat.</li>
      </ul>
   </td>
 </tr>
@@ -81,7 +81,7 @@ The document represents information available from the [tape change]
 <td>[<code>3.1</code>]</td>
   <td>
      <ul>
-<li>Simplified game messages because of a limitation of the interface</li>
+<li>Simplified game messages because of a limitation of the interface.</li>
      </ul>
   </td>
 </tr>
@@ -89,7 +89,7 @@ The document represents information available from the [tape change]
 <td>[<code>3.0.2</code>]</td>
   <td>
      <ul>
-<li>Added the possibility of revival based on when you press the <kbd>Enter</kbd>, while waiting for medical care <i>(mode injured)</i></li>
+<li>Added the possibility of revival based on when you press the <kbd>Enter</kbd>, while waiting for medical care <i>(mode injured)</i>.</li>
      </ul>
   </td>
 </tr>
@@ -106,12 +106,12 @@ The document represents information available from the [tape change]
 <td>[<code>3.0</code>]</td>
   <td>
      <ul>
-<li>Most of the text (game messages, descriptions, etc.) is translated from English into Russian (Translated By <a href="/Tourorist">Tourorist</a> and <a href="/KaMeG">KaMeG</a> ).</li>
-<li>Now when You severely wounded, the screen displays information about the remaining time before regeneration and the distance to the nearest physician near you (~ 500m)</li>
-<li>Removed the previously installed ATVs in [<code>ver.1.8</code>]</li>
+<li>Most of the text (game messages, descriptions, etc.) is translated from English into Russian (translated By <a href="/Tourorist">Tourorist</a> and <a href="/KaMeG">KaMeG</a>).</li>
+<li>Now when You severely wounded, the screen displays information about the remaining time before regeneration and the distance to the nearest physician near you (~ 500m).</li>
+<li>Removed the previously installed ATVs in [<code>ver.1.8</code>].</li>
 <li>Allowed to use thermal imaging to launchers Titan. Previously, it was forbidden in [<code>ver.1.7.1</code>].</li>
-<li>Allowed to use mortars</li>
-<li>Only supported <a href="http://www.armaholic.com/page.php?id=6231">CBA</a>, <a href="http://www.armaholic.com/page.php?id=22150">JSRS</a> and <a href="http://www.armaholic.com/page.php?id=20816">VTS</a> modifications</li>
+<li>Allowed to use mortars.</li>
+<li>Only supported <a href="http://www.armaholic.com/page.php?id=6231">CBA</a>, <a href="http://www.armaholic.com/page.php?id=22150">JSRS</a> and <a href="http://www.armaholic.com/page.php?id=20816">VTS</a> modifications.</li>
      </ul>
   </td>
 </tr>
@@ -119,7 +119,7 @@ The document represents information available from the [tape change]
 <td>[<code>2.0.1</code>]</td>
   <td>
      <ul>
-<li>Updated script Revival [<code>ver.0.98</code>]</li>
+<li>Updated script Revival [<code>ver.0.98</code>].</li>
      </ul>
   </td>
 </tr>
@@ -127,10 +127,10 @@ The document represents information available from the [tape change]
 <td>[<code>2.0</code>]</td>
   <td>
      <ul>
-<li>Many changes in the scripts in connection with the upgrade <a href="http://www.ahoyworld.co.uk/topic/726-aw-invade-annex-changelog-and-download/">Invade &amp; Annex</a> to the new version  [<code>ver.2.77</code>]
+<li>Many changes in the scripts in connection with the upgrade <a href="http://www.ahoyworld.co.uk/topic/726-aw-invade-annex-changelog-and-download/">Invade &amp; Annex</a> to the new version  [<code>ver.2.77</code>].
 <ul><li>Now, most of side mission, their execution requires direct contact with the main object reference. For example, the capture of intelligence, by downloading information from the found laptop. <i>This makes it impossible the remote destruction of the object.</i></li>
 <li>Optimization of background processes to reduce timing errors and increase the stability of the mission.</li></ul></li>
-<li>Added a few "Dirty hacks" from third-party developers. Is expected to increase FPS of most the players (~ 25%)</li>
+<li>Added a few "Dirty hacks" from third-party developers. Is expected to increase FPS of most the players (~ 25%).</li>
 <li>Added scripts <a href="https://en.wikipedia.org/wiki/Garbage_collection_(computer_science)"><i>garbage collection (GC)</i></a>. Is expected to increase performance by removing unnecessary objects.</li>
      </ul>
   </td>
@@ -139,9 +139,9 @@ The document represents information available from the [tape change]
 <td>[<code>1.8</code>]</td>
   <td>
      <ul>
-<li>Added 19 quads and markers on the map <i>For self-evacuation</i></li>
-<li>Added box weapons at auto-parking at the terminal</li>
-<li>Arsenal more is not available through cargo HEMTT</li>
+<li>Added 19 quads and markers on the map <i>For self-evacuation</i>.</li>
+<li>Added box weapons at auto-parking at the terminal.</li>
+<li>Arsenal more is not available through cargo HEMTT.</li>
      </ul>
   </td>
 </tr>
