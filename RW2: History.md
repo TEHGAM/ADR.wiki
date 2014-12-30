@@ -89,7 +89,7 @@ The document represents information available from the [tape change]
 <td>[<code>3.0.2</code>]</td>
   <td>
      <ul>
-<li>Added the possibility of revival based on when you press the <kbd>Enter</kbd>, while waiting for medical care <i>(Heavy wound)</i></li>
+<li>Added the possibility of revival based on when you press the <kbd>Enter</kbd>, while waiting for medical care <i>(mode injured)</i></li>
      </ul>
   </td>
 </tr>
