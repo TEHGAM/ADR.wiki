@@ -53,14 +53,24 @@ The document represents information available from the [tape change]
       <td>[<code>3.2.1</code>]</td>
       <td>
         <ul>
+<li>Simplification of text messages mission</li>
+<li>Renamed side mission "Puskoviki" more intuitive version of "air defense system" (an offer from Sky).</li>
+<li>Corrected errors in formatting reports of revival an respawn (noticed <a href="http://www.tehgam.com/viewtopic.php?p=10783#p10783">Noart</a>).</li>
+        </ul>
+      </td>
+    </tr>
+<tr>
+      <td>[<code>3.2</code>]</td>
+      <td>
+        <ul>
           <li>
-Simplification of text messages mission
+Added a script of the <a href="http://www.armaholic.com/page.php?id=27039">indication purposes</a> for military equipment (fixed <a href="/ussrlongbow">Longbow</a>)
           </li>
           <li>
-Renamed side mission "Puskoviki" more intuitive version of "air defense system" (an offer from Sky).
+...
           </li>
           <li>
-Corrected errors in formatting reports of revival an respawn (noticed <a href="http://www.tehgam.com/viewtopic.php?p=10783#p10783">Noart</a>).
+...
           </li>
         </ul>
       </td>
