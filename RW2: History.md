@@ -102,3 +102,16 @@ The document represents information available from the [tape change]
      </ul>
   </td>
 </tr>
+<tr>
+<td>[<code>3.0</code>]</td>
+  <td>
+     <ul>
+<li>Most of the text (game messages, descriptions, etc.) is translated from English into Russian (Translated By <a href="/Tourorist">Tourorist</a> and <a href="/KaMeG">KaMeG</a> ).</li>
+<li>Now when You severely wounded, the screen displays information about the remaining time before regeneration and the distance to the nearest physician near you (~ 500m)</li>
+<li>Removed the previously installed ATVs in [<code>ver.1.8</code>]</li>
+<li>Allowed to use thermal imaging to launchers Titan. Previously, it was forbidden in [<code>ver.1.7.1</code>].</li>
+<li>Allowed to use mortars</li>
+<li>Only supported <a href="http://www.armaholic.com/page.php?id=6231">CBA</a>, <a href="http://www.armaholic.com/page.php?id=22150">JSRS</a> and <a href="http://www.armaholic.com/page.php?id=20816">VTS</a> modifications</li>
+     </ul>
+  </td>
+</tr>
