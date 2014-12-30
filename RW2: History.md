@@ -65,7 +65,7 @@ The document represents information available from the [tape change]
         <ul>
 <li>Added a script of the <a href="http://www.armaholic.com/page.php?id=27039">indication purposes</a> for military equipment (added <a href="/ussrlongbow">Longbow</a>)</li>
 <li>Disabled mortar ballistic computer.</li>
-<li>Replacement combat helicopter on the transport helicopter (Hellcat).</li>
+<li>Replacement combat helicopter on the transport helicopter (Hellcat)./<i>Replacing combat modifications to the transport modification.</i></li>
         </ul>
       </td>
     </tr>
