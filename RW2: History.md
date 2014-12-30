@@ -124,7 +124,7 @@ The document represents information available from the [tape change]
   </td>
 </tr>
 <tr>
-<td>[<code>2.0.1</code>]</td>
+<td>[<code>2.0</code>]</td>
   <td>
      <ul>
 <li>Many changes in the scripts in connection with the upgrade <a href="http://www.ahoyworld.co.uk/topic/726-aw-invade-annex-changelog-and-download/">Invade &amp; Annex</a> to the new version  [<code>ver.2.77</code>]
