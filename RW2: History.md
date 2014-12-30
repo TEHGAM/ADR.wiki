@@ -98,7 +98,7 @@ The document represents information available from the [tape change]
   <td>
      <ul>
 <li>Added common instruction for mission</li>
-<li>Added new translation. <i>Localization</i></li>
+<li>Added new translation. <i>Localization RU</i></li>
      </ul>
   </td>
 </tr>
