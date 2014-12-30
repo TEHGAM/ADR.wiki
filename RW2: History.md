@@ -153,3 +153,13 @@ The document represents information available from the [tape change]
      </ul>
   </td>
 </tr>
+<tr>
+<td>[<code>1.7.1</code>]</td>
+  <td>
+     <ul>
+<li>The thermal imager is available only to technique and <a href="http://en.wikipedia.org/wiki/Laser_designator">laser designator</a>.</li>
+<li>Added the ability to completely turn off the grass.</li>
+<li>Fixed problem with squads menu.</li>
+     </ul>
+  </td>
+</tr>
