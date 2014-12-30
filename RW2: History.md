@@ -202,3 +202,11 @@ The document represents information available from the [tape change]
      </ul>
   </td>
 </tr>
+<tr>
+<td>[<code>1.5.3</code>]</td>
+  <td>
+     <ul>
+<li>A number of fixes from <a href="/AlNazir">Al Nazir</a>.</li>
+     </ul>
+  </td>
+</tr>
