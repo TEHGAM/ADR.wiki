@@ -60,20 +60,36 @@ The document represents information available from the [tape change]
       </td>
     </tr>
 <tr>
-      <td>[<code>3.2</code>]</td>
-      <td>
-        <ul>
+<td>[<code>3.2</code>]</td>
+  <td>
+     <ul>
 <li>Added a script of the <a href="http://www.armaholic.com/page.php?id=27039">indication purposes</a> for military equipment (added <a href="/ussrlongbow">Longbow</a>)</li>
 <li>Disabled mortar ballistic computer.</li>
 <li>Replacement combat helicopter on the transport helicopter (Hellcat)./<i>Replacing combat modifications to the transport modification.</i></li>
-        </ul>
-      </td>
-    </tr>
+     </ul>
+  </td>
+</tr>
 <tr>
-      <td>[<code>3.1.1</code>]</td>
-      <td>
-        <ul>
+<td>[<code>3.1.1</code>]</td>
+  <td>
+     <ul>
 <li>Added combat helicopter <b>Hellcat</b></li>
-        </ul>
-      </td>
-    </tr>
+     </ul>
+  </td>
+</tr>
+<tr>
+<td>[<code>3.1</code>]</td>
+  <td>
+     <ul>
+<li>Simplified game messages because of a limitation of the interface</li>
+     </ul>
+  </td>
+</tr>
+<tr>
+<td>[<code>3.0.2</code>]</td>
+  <td>
+     <ul>
+<li>Added the possibility of revival based on when you press the <kbd>Enter</kbd></li>
+     </ul>
+  </td>
+</tr>
