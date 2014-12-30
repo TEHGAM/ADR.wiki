@@ -145,3 +145,11 @@ The document represents information available from the [tape change]
      </ul>
   </td>
 </tr>
+<tr>
+<td>[<code>1.7.2</code>]</td>
+  <td>
+     <ul>
+<li>By popular demand, returned the ability to completely turn off the grass.</li>
+     </ul>
+  </td>
+</tr>
