@@ -163,3 +163,15 @@ The document represents information available from the [tape change]
      </ul>
   </td>
 </tr>
+<tr>
+<td>[<code>1.7</code>]</td>
+  <td>
+     <ul>
+<li>Added script<a href="http://forums.bistudio.com/showthread.php?148959-BTC-TK-punishment-script">=BTC=_TK (Teamkill)</a>In support of the corresponding item <a href="https://github.com/TEHGAM/RW2/wiki/RW:-Rules">Rules RW</a>.
+<ul><li><p>2 of punishment - a warning.</p><p> 10 penalties - blocking control character (Valid to restart the mission).</p></li></ul></li>
+<li>Arsenal is available through cargo HEMTT.</li>
+<li>Fixed another bug with duplicate squad menu.</li>
+<li>Removed mode observer for the administration.</li>
+     </ul>
+  </td>
+</tr>
