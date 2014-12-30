@@ -93,3 +93,12 @@ The document represents information available from the [tape change]
      </ul>
   </td>
 </tr>
+<tr>
+<td>[<code>3.0.1</code>]</td>
+  <td>
+     <ul>
+<li>Added common instruction for mission</li>
+<li>Added new translation. <i>Localization</i></li>
+     </ul>
+  </td>
+</tr>
