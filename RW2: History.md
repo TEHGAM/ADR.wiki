@@ -135,3 +135,13 @@ The document represents information available from the [tape change]
      </ul>
   </td>
 </tr>
+<tr>
+<td>[<code>1.8</code>]</td>
+  <td>
+     <ul>
+<li>Added 19 quads and markers on the map <i>For self-evacuation</i></li>
+<li>Added box weapons at auto-parking at the terminal</li>
+<li>Arsenal more is not available through cargo HEMTT</li>
+     </ul>
+  </td>
+</tr>
