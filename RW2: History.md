@@ -69,3 +69,11 @@ The document represents information available from the [tape change]
         </ul>
       </td>
     </tr>
+<tr>
+      <td>[<code>3.1.1</code>]</td>
+      <td>
+        <ul>
+<li>Added combat helicopter <b>Hellcat</b></li>
+        </ul>
+      </td>
+    </tr>
