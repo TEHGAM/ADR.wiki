@@ -5,8 +5,8 @@
 <table>
   <thead>
     <tr>
-      <th width="72%" align="left">&nbsp;&nbsp;&nbsp;Изменения</th>
-      <th width="28%" align="right">О выпуске&nbsp;&nbsp;&nbsp;</th>
+      <th width="75%" align="left">&nbsp;&nbsp;&nbsp;Изменения</th>
+      <th width="25%" align="right">О выпуске&nbsp;&nbsp;&nbsp;</th>
     </tr>
   </thead>
   <tbody>
@@ -27,7 +27,7 @@
       <td align="right" valign="top">
         <dl>
           <dd>Текущая версия<br>[<code>3.4.1</code>]</dd>
-          <dd>Дата&nbsp;обновления<br>30 декабря 2014 г</dd>
+          <dd>Дата обновления<br>30&nbsp;декабря&nbsp;2014&nbsp;г</dd>
           <dd>Автор сборки<br><a href="/tym32167">tym32167</a></dd>
           <dd>Журнализация<br><a href="/Tourorist">Tourorist</a></dd>
         </dl>
