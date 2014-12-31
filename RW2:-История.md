@@ -14,10 +14,10 @@
       <td valign="top">
         <ul>
           <li>
-Решен критический баг связанный с дублированием имен пассажиров техники (<a href="https://github.com/TEHGAM/RW2/issues/303">#303</a>).
+Решен критический баг с дублированием имен пассажиров техники (<a href="https://github.com/TEHGAM/RW2/issues/303">#303</a>).
           </li>
           <li>
-Расширена зона безопасности вблизи авиаангаров (<a href="https://github.com/TEHGAM/RW2/issues/2">#2</a>).
+Расширена безопасная зона вблизи авиаангаров (<a href="https://github.com/TEHGAM/RW2/issues/2">#2</a>).
           </li>
           <li>
 Добавлена разметка транспортной рем площадки за терминалом базы (<a href="https://github.com/TEHGAM/RW2/issues/307">#307</a>).
