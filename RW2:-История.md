@@ -5,8 +5,8 @@
 <table>
   <thead>
     <tr>
-      <th width="75%" align="left">&nbsp;&nbsp;&nbsp;Изменения</th>
-      <th width="25%" align="right">О выпуске&nbsp;&nbsp;&nbsp;</th>
+      <th width="72%" align="left">&nbsp;&nbsp;&nbsp;Изменения</th>
+      <th width="28%" align="right">О выпуске&nbsp;&nbsp;&nbsp;</th>
     </tr>
   </thead>
   <tbody>
