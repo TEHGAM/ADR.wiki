@@ -5,7 +5,7 @@
 <table>
   <thead>
     <tr>
-      <th width="75%" align="left">&nbsp;&nbsp;&nbsp;Изменения</th>
+      <th width="75%" align="left">&nbsp;&nbsp;&nbsp;Что нового</th>
       <th width="25%" align="right">О выпуске&nbsp;&nbsp;&nbsp;</th>
     </tr>
   </thead>
@@ -28,15 +28,15 @@
         <dl>
           <dd>Текущая версия<br>[<code>3.4.1</code>]</dd>
           <dd>Дата обновления<br>30&nbsp;декабря&nbsp;2014&nbsp;г</dd>
-          <dd>Автор сборки<br><a href="/tym32167">tym32167</a></dd>
-          <dd>Журнализация<br><a href="/Tourorist">Tourorist</a></dd>
+          <dd>Автор сборки<br><a href="https://github.com/tym32167">tym32167</a></dd>
+          <dd>Журнализация<br><a href="https://github.com/Tourorist">Tourorist</a></dd>
         </dl>
       </td>
     </tr>
   </tbody>
 </table>
 
-<h3>Предыдущие выпуски</h3>
+<h3>История обновлений</h3>
 <p>
 Здесь вы можете найти информацию о прошлых выпусках. Список отсортирован в обратном хронологическом порядке.
 </p>
