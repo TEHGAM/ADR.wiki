@@ -17,10 +17,10 @@
 Решен критический баг с дублированием имен пассажиров техники (<a href="https://github.com/TEHGAM/RW2/issues/303">#303</a>).
           </li>
           <li>
-Расширена безопасная зона вблизи авиаангаров (<a href="https://github.com/TEHGAM/RW2/issues/2">#2</a>).
+Добавлена разметка транспортной рем площадки за терминалом базы (<a href="https://github.com/TEHGAM/RW2/issues/307">#307</a>).
           </li>
           <li>
-Добавлена разметка транспортной рем площадки за терминалом базы (<a href="https://github.com/TEHGAM/RW2/issues/307">#307</a>).
+Расширена зона безопасности на базы до авиационных ангаров (<a href="https://github.com/TEHGAM/RW2/issues/2">#2</a>).
           </li>
         </ul>
       </td>
