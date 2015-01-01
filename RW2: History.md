@@ -11,9 +11,9 @@ The document represents information available from the [tape change]
     <tr>
       <td valign="top">
         <ul>
-<li>Fixed critical bug associated with the duplication of names of passengers (#303).</li>
-<li>Expanded security zone on the base (~ 800m) (#2).</li>
-<li>Added marker for repair place (#307).</li>
+<li>Fixed critical bug associated with the duplication of names of passengers.</li>
+<li>Expanded security zone on the base (~ 800m).</li>
+<li>Added marker for repair place.</li>
         </ul>
    </td>
       <td align="right" valign="top">
