@@ -20,7 +20,7 @@
   <li><strong><abbr title="Russian War #2">RW2</abbr></strong>
     <ul>
       <li><a href="/TEHGAM/RW2/wiki/RW2: Summary">Summary</a></li>
-      <li><a href="/TEHGAM/RW2/wiki/RW2: History">History</a>&nbsp;:construction:</li>
+      <li><a href="/TEHGAM/RW2/wiki/RW2: History">History</a></li>
     </ul>
   </li>
   <li><strong>Common</strong>
