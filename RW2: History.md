@@ -11,15 +11,14 @@ The document represents information available from the [tape change]
     <tr>
       <td valign="top">
         <ul>
-<li>Expanded safety zone of base (fixed <a href="/Noart537">Noart</a>).</li>
-<li>The number of crew members and passengers now displays correctly (fixed <a href="/PR9INICHEK">PR9INICHEK</a>).</li>
-<li>Added a ban on the capture hook boxes with weapons and equipment (fixed <a href="/PR9INICHEK">PR9INICHEK</a>).</li>
-<li>Updated script gear and equipment (VAS) to [ ver.2.6 ] (fixed <a href="/PR9INICHEK">PR9INICHEK</a>).</li>
+<li>Fixed critical bug associated with the duplication of names of passengers (#303).</li>
+<li>Expanded security zone on the base (~ 800m) (#2).</li>
+<li>Added marker for repair place (#307).</li>
         </ul>
    </td>
       <td align="right" valign="top">
         <dl>
-          <dd>The current version<br>[<code>3.4</code>]</dd>
+          <dd>The current version<br>[<code>3.4.1</code>]</dd>
           <dd>Date&nbsp;updates<br>17 November 2014</dd>
           <dd>The author assembly<br><a href="/tym32167">tym32167</a></dd>
           <dd>Logging<br><a href="/Tourorist">Tourorist</a></dd>
@@ -39,6 +38,17 @@ The document represents information available from the [tape change]
     </tr>
   </thead>
   <tbody>
+<tr>
+      <td>[<code>3.4</code>]</td>
+      <td>
+        <ul>
+<li>Expanded safety zone of base (fixed <a href="/Noart537">Noart</a>).</li>
+<li>The number of crew members and passengers now displays correctly (fixed <a href="/PR9INICHEK">PR9INICHEK</a>).</li>
+<li>Added a ban on the capture hook boxes with weapons and equipment (fixed <a href="/PR9INICHEK">PR9INICHEK</a>).</li>
+<li>Updated script gear and equipment (VAS) to [ ver.2.6 ] (fixed <a href="/PR9INICHEK">PR9INICHEK</a>).</li>
+        </ul>
+      </td>
+    </tr>
     <tr>
       <td>[<code>3.3</code>]</td>
       <td>
