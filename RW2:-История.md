@@ -27,7 +27,7 @@
       <td align="right" valign="top">
         <dl>
           <dd><sup>Текущая версия</sup><br>[<code>3.4.1</code>]</dd>
-          <dd><sup>Дата обновления</sup><br>30&nbsp;декабря&nbsp;2014&nbsp;г</dd>
+          <dd><sup>Дата обновления</sup><br>30.12.2014</dd>
           <dd><sup>Автор сборки</sup><br><a href="https://github.com/tym32167">tym32167</a></dd>
           <dd><sup>Журнализация</sup><br><a href="https://github.com/Tourorist">Tourorist</a></dd>
         </dl>
