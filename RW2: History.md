@@ -20,7 +20,7 @@ Resolved a critical bug related to mirroring of passenger names in vehicles (<a 
 Widened the safe zone around base, to include the area of nearby aircraft hangars (<a href="https://github.com/TEHGAM/RW2/issues/2">#2</a>).
           </li>
           <li>
-Added a ground decal highlighting the vehicle repair spot behind the terminal (<a href="https://github.com/TEHGAM/RW2/issues/307">#307</a>).
+Added a ground decal highlighting the vehicle repair spot behind the base terminal (<a href="https://github.com/TEHGAM/RW2/issues/307">#307</a>).
           </li>
         </ul>
       </td>
