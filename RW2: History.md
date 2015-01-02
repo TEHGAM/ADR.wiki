@@ -49,18 +49,20 @@ Added a ground decal highlighting the vehicle repair spot behind the terminal (<
     <tr>
       <td>[<code>3.4</code>]</td>
       <td>
-        <li>
+        <ul>
+          <li>
 Expanded the player safe zone at home base (modified by <a href="https://github.com/Noart537">Noart</a>).
-        </li>
-        <li>
+          </li>
+          <li>
 The number of crew members and passengers now displays correctly — this fix, along with the other changes in [<code>v3.4</code>] (mentioned below) were contributed by <a href="https://github.com/PR9INICHEK">PR9INICHEK</a>.
-        </li>
-        <li>
+          </li>
+          <li>
 Introduced a restriction on the use of helicopter slings to load resupply crates.
-        </li>
-        <li>
+          </li>
+          <li>
 Upgraded the Virtual Ammobox System (VAS) script to [<code>v2.6</code>].
-        </li>
+          </li>
+        </ul>
       </td>
     </tr>
     <tr>
