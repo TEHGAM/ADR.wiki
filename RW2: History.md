@@ -26,10 +26,10 @@ Added a ground decal highlighting the vehicle repair spot behind the terminal (<
       </td>
       <td align="right" valign="top">
         <dl>
-          <dd>Current&nbsp;version<br>[<code>3.4.1</code>]</dd>
-          <dd>Updated&nbsp;on<br>December&nbsp;30,&nbsp;2014</dd>
-          <dd>Shipping&nbsp;leader<br><a href="https://github.com/tym32167">tym32167</a></dd>
-          <dd>Chnagelog by<br><a href="https://github.com/Tourorist">Tourorist</a></dd>
+          <dd><sup>Current&nbsp;version</sup><br>[<code>3.4.1</code>]</dd>
+          <dd><sup>Updated&nbsp;on</sup><br>December&nbsp;30,&nbsp;2014</dd>
+          <dd><sup>Shipping&nbsp;leader</sup><br><a href="https://github.com/tym32167">tym32167</a></dd>
+          <dd><sup>Chnagelog&nbsp;by</sup><br><a href="https://github.com/Tourorist">Tourorist</a></dd>
         </dl>
       </td>
     </tr>
