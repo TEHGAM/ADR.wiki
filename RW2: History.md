@@ -17,7 +17,7 @@ This document summarizes information available from the <a href="https://github.
 Repositioned the HEMTT trucks in such a way, to avoid them colliding with one another and exploding upon respawn (<a href="https://github.com/TEHGAM/RW2/issues/323">#323</a>).
           </li>
           <li>
-Added the menu for <a href="http://www.armaholic.com/page.php?id=27757">controlling turret safety</a>, which allows helicopter pilots to restrict the use side-mounted MGs (<a href="https://github.com/TEHGAM/RW2/issues/322">#322</a>).
+Added the menu for <a href="http://www.armaholic.com/page.php?id=27757">controlling turret safety</a>, which allows helicopter pilots to restrict the use mounted MGs (<a href="https://github.com/TEHGAM/RW2/issues/322">#322</a>).
           </li>
           <li>
 Updated the embedded TeamSpeak address.
