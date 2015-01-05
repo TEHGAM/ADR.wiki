@@ -14,20 +14,20 @@ This document summarizes information available from the <a href="https://github.
       <td valign="top">
         <ul>
           <li>
-Resolved a critical bug related to mirroring of passenger names in vehicles (<a href="https://github.com/TEHGAM/RW2/issues/303">#303</a>).
+Repositioned the HEMTT trucks in such a way, to avoid them colliding with one another and exploding upon respawn (<a href="https://github.com/TEHGAM/RW2/issues/323">#323</a>).
           </li>
           <li>
-Widened the safe zone around base, to include the area of nearby aircraft hangars (<a href="https://github.com/TEHGAM/RW2/issues/2">#2</a>).
+Added the menu for <a href="http://www.armaholic.com/page.php?id=27757">controlling turret safety</a>, which allows helicopter pilots to restrict the use side-mounted MGs (<a href="https://github.com/TEHGAM/RW2/issues/322">#322</a>).
           </li>
           <li>
-Added a ground decal highlighting the vehicle repair spot behind the base terminal (<a href="https://github.com/TEHGAM/RW2/issues/307">#307</a>).
+Updated the embedded TeamSpeak address.
           </li>
         </ul>
       </td>
       <td align="right" valign="top">
         <dl>
-          <dd><sup>Current&nbsp;version</sup><br>[<code>3.4.1</code>]</dd>
-          <dd><sup>Updated&nbsp;on</sup><br>12.30.2014</dd>
+          <dd><sup>Current&nbsp;version</sup><br>[<code>3.4.2</code>]</dd>
+          <dd><sup>Updated&nbsp;on</sup><br>01.04.2015</dd>
           <dd><sup>Shipping&nbsp;leader</sup><br><a href="https://github.com/tym32167">tym32167</a></dd>
           <dd><sup>Chnagelog&nbsp;by</sup><br><a href="https://github.com/Tourorist">Tourorist</a></dd>
         </dl>
@@ -46,6 +46,22 @@ Added a ground decal highlighting the vehicle repair spot behind the base termin
     </tr>
   </thead>
   <tbody>
+    <tr>
+      <td>[<code>3.4.1</code>]</td>
+      <td>
+        <ul>
+          <li>
+Resolved a critical bug related to mirroring of passenger names in vehicles (<a href="https://github.com/TEHGAM/RW2/issues/303">#303</a>).
+          </li>
+          <li>
+Widened the safe zone around base, to include the area of nearby aircraft hangars (<a href="https://github.com/TEHGAM/RW2/issues/2">#2</a>).
+          </li>
+          <li>
+Added a ground decal highlighting the vehicle repair spot behind the base terminal (<a href="https://github.com/TEHGAM/RW2/issues/307">#307</a>).
+          </li>
+        </ul>
+      </td>
+    </tr>
     <tr>
       <td>[<code>3.4</code>]</td>
       <td>
