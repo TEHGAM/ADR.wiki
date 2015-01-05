@@ -14,20 +14,20 @@
       <td valign="top">
         <ul>
           <li>
-Решен критический баг связанный с дублированием имен пассажиров техники (<a href="https://github.com/TEHGAM/RW2/issues/303">#303</a>).
+Передвинули грузовики HEMTT таким образом, чтобы они друг друга не взрывали при повторном появлении (<a href="https://github.com/TEHGAM/RW2/issues/323">#323</a>).
           </li>
           <li>
-Расширена зона безопасности на базе, до авиационных ангаров включительно (<a href="https://github.com/TEHGAM/RW2/issues/2">#2</a>).
+Добавили <a href="http://www.armaholic.com/page.php?id=27757">меню контроля турелей</a>, которое дает пилотам вертолетов возможность блокировать стрельбу из боковых пулемётов (<a href="https://github.com/TEHGAM/RW2/issues/322">#322</a>).
           </li>
           <li>
-Добавлена разметка транспортной рем площадки за терминалом базы (<a href="https://github.com/TEHGAM/RW2/issues/307">#307</a>).
+Поправили встроенный адрес Тимспика (TS.TEHGAM.COM).
           </li>
         </ul>
       </td>
       <td align="right" valign="top">
         <dl>
-          <dd><sup>Текущая версия</sup><br>[<code>3.4.1</code>]</dd>
-          <dd><sup>Дата обновления</sup><br>30.12.2014</dd>
+          <dd><sup>Текущая версия</sup><br>[<code>3.4.2</code>]</dd>
+          <dd><sup>Дата обновления</sup><br>04.01.2015</dd>
           <dd><sup>Автор сборки</sup><br><a href="https://github.com/tym32167">tym32167</a></dd>
           <dd><sup>Журнализация</sup><br><a href="https://github.com/Tourorist">Tourorist</a></dd>
         </dl>
@@ -49,6 +49,22 @@
     </tr>
   </thead>
   <tbody>
+    <tr>
+      <td>[<code>3.4.1</code>]</td>
+      <td>
+        <ul>
+          <li>
+Решен критический баг связанный с дублированием имен пассажиров техники (<a href="https://github.com/TEHGAM/RW2/issues/303">#303</a>).
+          </li>
+          <li>
+Расширена зона безопасности на базе, до авиационных ангаров включительно (<a href="https://github.com/TEHGAM/RW2/issues/2">#2</a>).
+          </li>
+          <li>
+Добавлена разметка транспортной рем площадки за терминалом базы (<a href="https://github.com/TEHGAM/RW2/issues/307">#307</a>).
+          </li>
+        </ul>
+      </td>
+    </tr>
     <tr>
       <td>[<code>3.4</code>]</td>
       <td>
