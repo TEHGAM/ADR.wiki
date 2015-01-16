@@ -1,4 +1,4 @@
-| Название       | Russian War №2 (www.tehgam.com)
+| Название       | TEHGAM 2 (www.tehgam.com)
 | :------------- | :------------------------------
 | IP-адрес       | `213.21.12.135:2302`
 | Слоты          | 35
@@ -10,4 +10,4 @@
 | Монитор        | [![](http://mon.tehgam.com/mon.php?s=3)](http://www.gametracker.com/server_info/213.21.12.135:2302/)
 | Железо         | <ul><li>[Процессор](//ru.wikipedia.org/wiki/Процессор) – [Q9400](http://ark.intel.com/ru/products/35365) на стандартных частотах.</li><li>[Память](//ru.wikipedia.org/wiki/Оперативная_память) – 6 ГБ.</li><li>[Система](//ru.wikipedia.org/wiki/Операционная_система) – [Windows 8.1](//ru.wikipedia.org/wiki/Windows_8.1) (x86-64).</li></ul>
 
-> Добро пожаловать на <abbr title="Russian War №2">RW2</abbr>.<br>Пожалуйста, соблюдайте наши [[правила|RW:-Правила]] и [этикет](http://tehgam.com/viewtopic.php?f=11&t=6) игры.<br>Приятного времяпровождения!
+> Добро пожаловать на Второй.<br>Пожалуйста, соблюдайте наши [[правила|RW:-Правила]] и [этикет](http://tehgam.com/viewtopic.php?f=11&t=6) игры.<br>Приятного времяпровождения!
