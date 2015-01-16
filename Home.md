@@ -8,25 +8,25 @@
     <th scope="col" align="left">In English</th>
   </tr>
   <tr>
-    <td scope="rowgroup" rowspan="2"><code>RW2</code></td>
-    <td valign="top"><a href="/TEHGAM/RW2/wiki/RW2:-Сводка"><strong>Сводка</strong></a>&nbsp;– общие сведения о сервере, его конфигурации, а также об официальной миссии <abbr title="Russian War №2">RW2</abbr> и её разработчиках.</td>
-    <td valign="top"><a href="/TEHGAM/RW2/wiki/RW2:-Summary"><strong>Summary</strong></a>&nbsp;– general information about the server, its configuration, as well as the official <abbr title="Russian War #2">RW2</abbr> mission and its developers.</td>
+    <td scope="rowgroup" rowspan="2"><code>T2</code></td>
+    <td valign="top"><a href="/TEHGAM/RW2/wiki/RW2:-Сводка"><strong>Сводка</strong></a> – общие сведения о <abbr title="TEHGAM 2">T2</abbr>, его конфигурации, а также об <abbr title="Annex Дone Right">AДR</abbr> — официальной миссии сервера и её разработчиках.</td>
+    <td valign="top"><a href="/TEHGAM/RW2/wiki/RW2:-Summary"><strong>Summary</strong></a> – general information about <abbr title="TEHGAM 2">T2</abbr>, its configuration, as well as <abbr title="Annex Дone Right">AДR</abbr> — the server's official mission and its developers.</td>
   </tr>
   <tr valign="top">
-    <td><a href="/TEHGAM/RW2/wiki/RW2:-История"><strong>История</strong></a>&nbsp;– история разработки официальной миссии сервера.</td>
-    <td><a href="/TEHGAM/RW2/wiki/RW2:-History"><strong>History</strong></a>&nbsp;– development history of the server's official mission.</td>
+    <td><a href="/TEHGAM/RW2/wiki/RW2:-История"><strong>История</strong></a> – история разработки Annex Дone Right.</td>
+    <td><a href="/TEHGAM/RW2/wiki/RW2:-History"><strong>History</strong></a> – development history of Annex Дone Right.</td>
   </tr>
   <tr>
-    <td scope="rowgroup" rowspan="3"><code>RW#</code></td>
-    <td valign="top"><a href="/TEHGAM/RW2/wiki/RW:-Правила"><strong>Правила</strong></a>&nbsp;– основные правила поведения для игроков на <abbr title="Russian War">RW</abbr> и других аффилированных игровых серверах проекта.</td>
-    <td valign="top"><a href="/TEHGAM/RW2/wiki/RW:-Rules"><strong>Rules</strong></a>&nbsp;– common rules of conduct for players on <abbr title="Russian War">RW</abbr> and other game servers affiliated with our project.</td>
+    <td scope="rowgroup" rowspan="3"><code>T#</code></td>
+    <td valign="top"><a href="/TEHGAM/RW2/wiki/RW:-Правила"><strong>Правила</strong></a> – основные правила поведения для игроков на TEHGAM и других аффилированных игровых серверах проекта.</td>
+    <td valign="top"><a href="/TEHGAM/RW2/wiki/RW:-Rules"><strong>Rules</strong></a> – common rules of conduct for players on TEHGAM and other game servers affiliated with the project.</td>
   </tr>
   <tr>
-    <td valign="top"><a href="/TEHGAM/RW2/wiki/Анкета:-Жалоба"><strong>Жалоба</strong></a>&nbsp;– анкета для подачи формальных жалоб на других игроков, замеченных за нарушением правил сервера.</td>
-    <td valign="top"><a href="/TEHGAM/RW2/wiki/Form:-Complaint"><strong>Complaint</strong></a>&nbsp;– a request form meant for formal complaints against other players who get caught breaking the server rules.</td>
+    <td valign="top"><a href="/TEHGAM/RW2/wiki/Анкета:-Жалоба"><strong>Жалоба</strong></a> – анкета для подачи формальных жалоб на других игроков, замеченных за нарушением правил сервера.</td>
+    <td valign="top"><a href="/TEHGAM/RW2/wiki/Form:-Complaint"><strong>Complaint</strong></a> – a request form meant for formal complaints against other players, who get caught breaking the server rules.</td>
   </tr>
   <tr>
-    <td valign="top"><a href="/TEHGAM/RW2/wiki/Анкета:-Обжалование"><strong>Обжалование</strong></a>&nbsp;– как только оправитесь от удара административной кувалдой, пользуйтесь этой анкетой чтобы обжаловать наказание.</td>
-    <td valign="top"><a href="/TEHGAM/RW2/wiki/Form:-Appeal"><strong>Appeal</strong></a>&nbsp;– in case you'll have the misfortune of finding yourself on the receiving end of a banhammer, use this form to appeal your punishment.</td>
+    <td valign="top"><a href="/TEHGAM/RW2/wiki/Анкета:-Обжалование"><strong>Обжалование</strong></a> – как только оправитесь от удара административной кувалдой, пользуйтесь этой анкетой чтобы обжаловать ваше наказание.</td>
+    <td valign="top"><a href="/TEHGAM/RW2/wiki/Form:-Appeal"><strong>Appeal</strong></a> – in case you'll have the misfortune of finding yourself on the receiving end of a banhammer, use this form to appeal your punishment.</td>
   </tr>
 </table>
