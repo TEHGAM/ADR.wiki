@@ -26,7 +26,7 @@
     <td valign="top"><a href="/TEHGAM/RW2/wiki/Form:-Complaint"><strong>Complaint</strong></a> – a request form meant for formal complaints against other players, who get caught breaking the server rules.</td>
   </tr>
   <tr>
-    <td valign="top"><a href="/TEHGAM/RW2/wiki/Анкета:-Обжалование"><strong>Обжалование</strong></a> – как только оправитесь от удара админ кувалдой, пользуйтесь этой анкетой чтобы обжаловать ваше наказание.</td>
+    <td valign="top"><a href="/TEHGAM/RW2/wiki/Анкета:-Обжалование"><strong>Обжалование</strong></a> – как только оправитесь от удара админ кувалдой, пользуйтесь этой анкетой чтобы обжаловать свое наказание.</td>
     <td valign="top"><a href="/TEHGAM/RW2/wiki/Form:-Appeal"><strong>Appeal</strong></a> – in case you'll have the misfortune of finding yourself on the receiving end of a banhammer, use this form to appeal your punishment.</td>
   </tr>
 </table>
