@@ -17,7 +17,7 @@
 </ul>
 <h5>In English</h5>
 <ul>
-  <li><strong><abbr title="TEHGAM 2 — The second">T2</abbr></strong>
+  <li><strong><abbr title="TEHGAM 2 — The Second">T2</abbr></strong>
     <ul>
       <li><a href="/TEHGAM/RW2/wiki/RW2: Summary">Summary</a></li>
       <li><a href="/TEHGAM/RW2/wiki/RW2: History">History</a></li>
