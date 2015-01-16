@@ -1,4 +1,4 @@
-| Name           | Russian War #2 (www.tehgam.com)
+| Name           | TEHGAM 2 (www.tehgam.com)
 | :------------- | :------------------------------
 | IP address     | `213.21.12.135:2302`
 | Slots          | 35
@@ -10,4 +10,4 @@
 | Monitor        | [![](http://mon.tehgam.com/mon.php?s=3)](http://www.gametracker.com/server_info/213.21.12.135:2302/)
 | Hardware       | <ul><li>[CPU](//en.wikipedia.org/wiki/Central_processing_unit) – [Q9400](http://ark.intel.com/products/35365) at default clock speeds.</li><li>[RAM](//en.wikipedia.org/wiki/Random-access_memory) – 6 GB.</li><li>[OS](//en.wikipedia.org/wiki/Operating_system) – [Windows 8.1](//en.wikipedia.org/wiki/Windows_8.1) (x86-64).</li></ul>
 
-> Welcome to <abbr title="Russian War #2">RW2</abbr>.<br>Please, follow our [[rules|RW:-Rules]] and [etiquette](//community.bistudio.com/wiki/Guide_to_Online_Etiquette) of the game.<br>Have a pleasant time!
+> Welcome to The Second.<br>Please, follow our [[rules|RW:-Rules]] and [etiquette](//community.bistudio.com/wiki/Guide_to_Online_Etiquette) of the game.<br>Have a pleasant time!
