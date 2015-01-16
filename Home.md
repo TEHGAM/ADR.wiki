@@ -18,8 +18,8 @@
   </tr>
   <tr>
     <td scope="rowgroup" rowspan="3"><code>T#</code></td>
-    <td valign="top"><a href="/TEHGAM/RW2/wiki/RW:-Правила"><strong>Правила</strong></a> – основные правила поведения для игроков на TEHGAM и других аффилированных игровых серверах проекта.</td>
-    <td valign="top"><a href="/TEHGAM/RW2/wiki/RW:-Rules"><strong>Rules</strong></a> – common rules of conduct for players on TEHGAM and other game servers affiliated with the project.</td>
+    <td valign="top"><a href="/TEHGAM/RW2/wiki/RW:-Правила"><strong>Правила</strong></a> – основные правила поведения для игроков на <abbr title="TEHGAM сервера (1-4)">T#</abbr> и других аффилированных игровых серверах проекта.</td>
+    <td valign="top"><a href="/TEHGAM/RW2/wiki/RW:-Rules"><strong>Rules</strong></a> – common rules of conduct for players on <abbr title="TEHGAM servers (1-4)">T#</abbr> and other game servers affiliated with the project.</td>
   </tr>
   <tr>
     <td valign="top"><a href="/TEHGAM/RW2/wiki/Анкета:-Жалоба"><strong>Жалоба</strong></a> – анкета для подачи формальных жалоб на других игроков, замеченных за нарушением правил сервера.</td>
