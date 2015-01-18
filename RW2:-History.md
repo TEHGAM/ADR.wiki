@@ -25,6 +25,9 @@ Sagonisi Outpost is now among the possible locations for side mission occurence.
           <li>
 The view distance script (<a href="http://www.armaholic.com/page.php?id=19751">TAW_VD</a>) has been upgraded to [<code>v1.4</code>], garbage collection script to [<code>v1.9</code>] (<a href="https://github.com/TEHGAM/RW2/issues/290">#290</a>).
           </li>
+          <li>
+Our branch of <a href="https://bitbucket.org/ahoyworld/aw-i-a-2">Invade &amp; Annex</a> now has a proper name — Annex Дone Right (<a href="https://github.com/TEHGAM/RW2/issues/310">#310</a>).
+          </li>
         </ul>
       </td>
       <td align="right" valign="top">
