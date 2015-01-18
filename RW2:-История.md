@@ -14,20 +14,23 @@
       <td valign="top">
         <ul>
           <li>
-Передвинули грузовики HEMTT таким образом, чтобы они друг друга не взрывали при их появлении (<a href="https://github.com/TEHGAM/RW2/issues/323">#323</a>).
+Медики теперь получают 2 очка за возрождение своих (<a href="https://github.com/TEHGAM/RW2/issues/288">#288</a>).
           </li>
           <li>
-Добавили <a href="http://www.armaholic.com/page.php?id=27757">меню контроля турелей</a>, которое дает пилотам вертолетов возможность блокировать стрельбу из боковых пулемётов (<a href="https://github.com/TEHGAM/RW2/issues/322">#322</a>).
+При защите основной точки, у врага среди вертолетов в наличии теперь только два Каймана.
           </li>
           <li>
-Поправили встроенный адрес Тимспика.
+Застава Сагониси теперь является одним из возможных местоположений для дополнительных заданий.
+          </li>
+          <li>
+Скрипт управленя дальностью отображения и прорисовки (<a href="http://www.armaholic.com/page.php?id=19751">TAW_VD</a>) обновлен до [<code>вер.1.4</code>], скрипт очистки мусора до [<code>вер.1.9</code>] (<a href="https://github.com/TEHGAM/RW2/issues/290">#290</a>).
           </li>
         </ul>
       </td>
       <td align="right" valign="top">
         <dl>
-          <dd><sup>Текущая версия</sup><br>[<code>3.4.2</code>]</dd>
-          <dd><sup>Дата обновления</sup><br>04.01.2015</dd>
+          <dd><sup>Текущая версия</sup><br>[<code>3.4.3</code>]</dd>
+          <dd><sup>Дата обновления</sup><br>18.01.2015</dd>
           <dd><sup>Автор сборки</sup><br><a href="https://github.com/tym32167">tym32167</a></dd>
           <dd><sup>Журнализация</sup><br><a href="https://github.com/Tourorist">Tourorist</a></dd>
         </dl>
@@ -49,6 +52,22 @@
     </tr>
   </thead>
   <tbody>
+    <tr>
+      <td>[<code>3.4.2</code>]</td>
+      <td>
+        <ul>
+          <li>
+Передвинули грузовики HEMTT таким образом, чтобы они друг друга не взрывали при их появлении (<a href="https://github.com/TEHGAM/RW2/issues/323">#323</a>).
+          </li>
+          <li>
+Добавили <a href="http://www.armaholic.com/page.php?id=27757">меню контроля турелей</a>, которое дает пилотам вертолетов возможность блокировать стрельбу из боковых пулемётов (<a href="https://github.com/TEHGAM/RW2/issues/322">#322</a>).
+          </li>
+          <li>
+Поправили встроенный адрес Тимспика.
+          </li>
+        </ul>
+      </td>
+    </tr>
     <tr>
       <td>[<code>3.4.1</code>]</td>
       <td>
