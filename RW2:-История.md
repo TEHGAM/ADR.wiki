@@ -25,6 +25,9 @@
           <li>
 Скрипт управленя дальностью отображения и прорисовки (<a href="http://www.armaholic.com/page.php?id=19751">TAW_VD</a>) обновлен до [<code>вер.1.4</code>], скрипт очистки мусора до [<code>вер.1.9</code>] (<a href="https://github.com/TEHGAM/RW2/issues/290">#290</a>).
           </li>
+          <li>
+Наше ответвление <a href="https://bitbucket.org/ahoyworld/aw-i-a-2">Invade &amp; Annex</a> теперь имеет собственное название — Annex Дone Right (<a href="https://github.com/TEHGAM/RW2/issues/310">#310</a>).
+          </li>
         </ul>
       </td>
       <td align="right" valign="top">
