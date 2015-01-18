@@ -14,7 +14,7 @@ This document summarizes information available from the <a href="https://github.
       <td valign="top">
         <ul>
           <li>
-Medics are now awarded 2 points for reviving teammates (<a href="https://github.com/TEHGAM/RW2/issues/288">#288</a>).
+Medics are now awarded 2 points for reviving fallen teammates (<a href="https://github.com/TEHGAM/RW2/issues/288">#288</a>).
           </li>
           <li>
 During AO defense, among helicopters at their disposal the enemy forces now have only two Kajmans.
