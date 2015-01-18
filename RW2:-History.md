@@ -14,20 +14,23 @@ This document summarizes information available from the <a href="https://github.
       <td valign="top">
         <ul>
           <li>
-Repositioned the HEMTT trucks in such a way, to avoid them colliding with one another and exploding upon respawn (<a href="https://github.com/TEHGAM/RW2/issues/323">#323</a>).
+Medics are now awarded 2 points for reviving teammates (<a href="https://github.com/TEHGAM/RW2/issues/288">#288</a>).
           </li>
           <li>
-Added the menu for <a href="http://www.armaholic.com/page.php?id=27757">controlling turret safety</a>, which allows helicopter pilots to restrict the use mounted MGs (<a href="https://github.com/TEHGAM/RW2/issues/322">#322</a>).
+During AO defense, among helicopters at their disposal the enemy forces now have only two Kajmans.
           </li>
           <li>
-Updated the embedded TeamSpeak address.
+Sagonisi Outpost is now among the possible locations for side mission occurence.
+          </li>
+          <li>
+The view distance script (<a href="http://www.armaholic.com/page.php?id=19751">TAW_VD</a>) has been upgraded to [<code>v1.4</code>], garbage collection script to [<code>v1.9</code>] (<a href="https://github.com/TEHGAM/RW2/issues/290">#290</a>).
           </li>
         </ul>
       </td>
       <td align="right" valign="top">
         <dl>
-          <dd><sup>Current&nbsp;version</sup><br>[<code>3.4.2</code>]</dd>
-          <dd><sup>Updated&nbsp;on</sup><br>01.04.2015</dd>
+          <dd><sup>Current&nbsp;version</sup><br>[<code>3.4.3</code>]</dd>
+          <dd><sup>Updated&nbsp;on</sup><br>01.18.2015</dd>
           <dd><sup>Shipping&nbsp;leader</sup><br><a href="https://github.com/tym32167">tym32167</a></dd>
           <dd><sup>Chnagelog&nbsp;by</sup><br><a href="https://github.com/Tourorist">Tourorist</a></dd>
         </dl>
@@ -46,6 +49,22 @@ Updated the embedded TeamSpeak address.
     </tr>
   </thead>
   <tbody>
+    <tr>
+      <td>[<code>3.4.2</code>]</td>
+      <td>
+        <ul>
+          <li>
+Repositioned the HEMTT trucks in such a way, to avoid them colliding with one another and exploding upon respawn (<a href="https://github.com/TEHGAM/RW2/issues/323">#323</a>).
+          </li>
+          <li>
+Added the menu for <a href="http://www.armaholic.com/page.php?id=27757">controlling turret safety</a>, which allows helicopter pilots to restrict the use mounted MGs (<a href="https://github.com/TEHGAM/RW2/issues/322">#322</a>).
+          </li>
+          <li>
+Updated the embedded TeamSpeak address.
+          </li>
+        </ul>
+      </td>
+    </tr>
     <tr>
       <td>[<code>3.4.1</code>]</td>
       <td>
