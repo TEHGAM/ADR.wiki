@@ -23,7 +23,7 @@ During AO defense, among helicopters at their disposal the enemy forces now have
 Sagonisi Outpost is now among the possible locations for side mission occurence.
           </li>
           <li>
-The view distance script (<a href="http://www.armaholic.com/page.php?id=19751">TAW_VD</a>) has been upgraded to [<code>v1.4</code>], garbage collection script to [<code>v1.9</code>] (<a href="https://github.com/TEHGAM/RW2/issues/290">#290</a>).
+The view distance script (<a href="http://www.armaholic.com/page.php?id=19751">TAW_VD</a>) has been upgraded to <kbd>v1.4</kbd>, garbage collection script to <kbd>v1.9</kbd> (<a href="https://github.com/TEHGAM/RW2/issues/290">#290</a>).
           </li>
           <li>
 Our branch of <a href="https://bitbucket.org/ahoyworld/aw-i-a-2">Invade &amp; Annex</a> now has a proper name — Annex Дone Right (<a href="https://github.com/TEHGAM/RW2/issues/310">#310</a>).
@@ -32,7 +32,7 @@ Our branch of <a href="https://bitbucket.org/ahoyworld/aw-i-a-2">Invade &amp; An
       </td>
       <td align="right" valign="top">
         <dl>
-          <dd><sup>Current&nbsp;version</sup><br>[<code>3.4.3</code>]</dd>
+          <dd><sup>Current&nbsp;version</sup><br><kbd>v3.4.3</kbd></dd>
           <dd><sup>Updated&nbsp;on</sup><br>01.18.2015</dd>
           <dd><sup>Shipping&nbsp;leader</sup><br><a href="https://github.com/tym32167">tym32167</a></dd>
           <dd><sup>Chnagelog&nbsp;by</sup><br><a href="https://github.com/Tourorist">Tourorist</a></dd>
@@ -53,7 +53,7 @@ Our branch of <a href="https://bitbucket.org/ahoyworld/aw-i-a-2">Invade &amp; An
   </thead>
   <tbody>
     <tr>
-      <td>[<code>3.4.2</code>]</td>
+      <td><kbd>v3.4.2</kbd></td>
       <td>
         <ul>
           <li>
@@ -69,7 +69,7 @@ Updated the embedded TeamSpeak address.
       </td>
     </tr>
     <tr>
-      <td>[<code>3.4.1</code>]</td>
+      <td><kbd>v3.4.1</kbd></td>
       <td>
         <ul>
           <li>
@@ -85,26 +85,26 @@ Added a ground decal highlighting the vehicle repair spot behind the base termin
       </td>
     </tr>
     <tr>
-      <td>[<code>3.4</code>]</td>
+      <td><kbd>v3.4</kbd></td>
       <td>
         <ul>
           <li>
 Expanded the player safe zone at home base (modified by <a href="https://github.com/Noart537">Noart</a>).
           </li>
           <li>
-The number of crew members and passengers now displays correctly — this fix, along with the other changes in [<code>v3.4</code>] (mentioned below) were contributed by <a href="https://github.com/PR9INICHEK">PR9INICHEK</a>.
+The number of crew members and passengers now displays correctly — this fix, along with the other changes in <kbd>v3.4</kbd> (mentioned below) were contributed by <a href="https://github.com/PR9INICHEK">PR9INICHEK</a>.
           </li>
           <li>
 Introduced a restriction on the use of helicopter slings to load resupply crates.
           </li>
           <li>
-Upgraded the Virtual Ammobox System (VAS) script to [<code>v2.6</code>].
+Upgraded the Virtual Ammobox System (VAS) script to <kbd>v2.6</kbd>.
           </li>
         </ul>
       </td>
     </tr>
     <tr>
-      <td>[<code>3.3</code>]</td>
+      <td><kbd>v3.3</kbd></td>
       <td>
         <ul>
           <li>
@@ -120,7 +120,7 @@ Enabled the <a href="http://www.rtdynamics.com/">RotorLib</a> library on the ser
       </td>
     </tr>
     <tr>
-      <td>[<code>3.2.1</code>]</td>
+      <td><kbd>v3.2.1</kbd></td>
       <td>
         <ul>
           <li>
@@ -136,7 +136,7 @@ Corrected an error in message formatting of the respawn screen (spotted by <a hr
       </td>
     </tr>
     <tr>
-      <td>[<code>3.2</code>]</td>
+      <td><kbd>v3.2</kbd></td>
       <td>
         <ul>
           <li>
@@ -152,7 +152,7 @@ Replaced the Hellcat available at base from an armed version to its transport co
       </td>
     </tr>
     <tr>
-      <td>[<code>3.1.1</code>]</td>
+      <td><kbd>v3.1.1</kbd></td>
       <td>
         <ul>
           <li>
@@ -162,7 +162,7 @@ Added an armed Hellcat near the current spawn area of Pawnee, at the location of
       </td>
     </tr>
     <tr>
-      <td>[<code>3.1</code>]</td>
+      <td><kbd>v3.1</kbd></td>
       <td>
         <ul>
           <li>
@@ -172,7 +172,7 @@ Modified the mission texts to account for spatial constraints of game interface.
       </td>
     </tr>
     <tr>
-      <td>[<code>3.0.2</code>]</td>
+      <td><kbd>v3.0.2</kbd></td>
       <td>
          <ul>
            <li>
@@ -182,7 +182,7 @@ Gave players the option to respawn back at base via the <kbd>Enter</kbd> key pre
       </td>
     </tr>
     <tr>
-      <td>[<code>3.0.1</code>]</td>
+      <td><kbd>v3.0.1</kbd></td>
       <td>
          <ul>
            <li>
@@ -195,7 +195,7 @@ Added new translation strings. The localization effort is still ongoing.
       </td>
     </tr>
     <tr>
-    <td>[<code>3.0</code>]</td>
+    <td><kbd>v3.0</kbd></td>
       <td>
          <ul>
            <li>
@@ -205,10 +205,10 @@ Translated majority of the original materials (game messages, descriptions, etc.
 Now when you severely wounded, the screen displays information about the time remaining to respawn back at base, as well as distance to the nearest friendly medic (if such exists within 500m radius).
            </li>
            <li>
-Removed all auxiliary ATVs, previously introduced in [<code>v1.8</code>].
+Removed all auxiliary ATVs, previously introduced in <kbd>v1.8</kbd>.
            </li>
            <li>
-Lifted restriction on the use of thermal imaging modes on Titan launchers, reverting the change from [<code>v1.7.1</code>].
+Lifted restriction on the use of thermal imaging modes on Titan launchers, reverting the change from <kbd>v1.7.1</kbd>.
            </li>
            <li>
 Allowed the use of mortars.
@@ -220,7 +220,7 @@ Removed all dependencies on third-party extensions, thus leaving only the option
       </td>
     </tr>
     <tr>
-      <td>[<code>2.0.1</code>]</td>
+      <td><kbd>v2.0.1</kbd></td>
       <td>
         <ul>
           <li>
@@ -230,11 +230,11 @@ Updated the player revival script to [<code>v0.98</code>].
       </td>
     </tr>
     <tr>
-      <td>[<code>2.0</code>]</td>
+      <td><kbd>v2.0</kbd></td>
       <td>
         <ul>
           <li>
-Changed most mission scripts in connection with the upgrade of base <a href="http://www.ahoyworld.co.uk/topic/726-aw-invade-annex-changelog-and-download/">Invade &amp; Annex</a> to  [<code>v2.77</code>].
+Changed most mission scripts in connection with the upgrade of base <a href="http://www.ahoyworld.co.uk/topic/726-aw-invade-annex-changelog-and-download/">Invade &amp; Annex</a> to  <kbd>v2.77</kbd>.
             <ul>
               <li>
                 <p>
@@ -250,7 +250,7 @@ Optimized several background processes to reduce <a href="https://en.wikipedia.o
             </ul>
           </li>
           <li>
-Added a number of <a href="http://en.wikipedia.org/wiki/Quick-and-dirty">quick-and-dirty</a> solutions from third-party developers. As the result, a 25% increase in FPS is expected for some players.
+Added a number of <a href="http://en.wikipedia.org/wiki/Quick-and-dirty">quick-and-dirty</a> solutions from third-party developers. As the result, a FPS increase is expected for some players.
           </li>
           <li>
 Added scripts regulating the <a href="https://en.wikipedia.org/wiki/Garbage_collection_(computer_science)">garbage collection</a>. Among other tasks performed by them, the removal of unnecessary objects off the grid is expected to substantially increase server performance.
@@ -259,7 +259,7 @@ Added scripts regulating the <a href="https://en.wikipedia.org/wiki/Garbage_coll
       </td>
     </tr>
     <tr>
-      <td>[<code>1.8</code>]</td>
+      <td><kbd>v1.8</kbd></td>
       <td>
         <ul>
           <li>
@@ -280,20 +280,20 @@ Arsenal is no longer available through cargo <a href="http://en.wikipedia.org/wi
       </td>
     </tr>
     <tr>
-      <td>[<code>1.7.2</code>]</td>
+      <td><kbd>v1.7.2</kbd></td>
       <td>
         <ul>
           <li>
 By popular demand, returned the option to completely turn off grass rendering.
           </li>
           <li>
-Increased the chance of radio tower being enclosed by minefield up to 90%.
+Increased the chance of radio tower being enclosed by minefield up to <kbd>90%</kbd>.
           </li>
         </ul>
       </td>
     </tr>
     <tr>
-      <td>[<code>1.7.1</code>]</td>
+      <td><kbd>v1.7.1</kbd></td>
       <td>
         <ul>
           <li>
@@ -309,7 +309,7 @@ Resolved all known issues with the squad management script.
       </td>
     </tr>
     <tr>
-      <td>[<code>1.7</code>]</td>
+      <td><kbd>v1.7</kbd></td>
       <td>
         <ul>
           <li>
@@ -336,14 +336,14 @@ Removed the spectator mode for some administrators — <a href="http://www.tehga
       </td>
     </tr>
     <tr>
-      <td>[<code>1.6.2</code>]</td>
+      <td><kbd>v1.6.2</kbd></td>
       <td>
         <ul>
           <li>
 Increased the number of opponents (<a href="https://en.wikipedia.org/wiki/Artificial_intelligence_(video_games)">AI</a>) in the ranks of AO defenders and as part of a counter-attacking force, populating the mission area during its capture and a subsequent defense.
           </li>
           <li>
-Increased the probability of a minefield occurrence near the AO radio tower from 50% to 80%.
+Increased the probability of a minefield occurrence near the AO radio tower from <kbd>50%</kbd> to <kbd>80%</kbd>.
           </li>
           <li>
 Squad management is no longer tied to a physical object and is now available everywhere from the mouse scroll menu.
@@ -352,7 +352,7 @@ Squad management is no longer tied to a physical object and is now available eve
       </td>
     </tr>
     <tr>
-      <td>[<code>1.6.1</code>]</td>
+      <td><kbd>v1.6.1</kbd></td>
       <td>
         <ul>
           <li>
@@ -365,7 +365,7 @@ Increased the Greyhawk's respawn height at its initial base location, from <kbd>
       </td>
     </tr>
     <tr>
-      <td>[<code>1.6</code>]</td>
+      <td><kbd>v1.6</kbd></td>
       <td>
         <ul>
           <li>
@@ -375,7 +375,7 @@ Added the <a href="https://community.bistudio.com/wiki/Arsenal">Virtual Arsenal<
       </td>
     </tr>
     <tr>
-      <td>[<code>1.5.3</code>]</td>
+      <td><kbd>v1.5.3</kbd></td>
       <td>
         <ul>
           <li>
@@ -385,20 +385,20 @@ A number of fixes from <a href="https://github.com/AlNazir">Al Nazir</a>.
       </td>
     </tr>
     <tr>
-      <td>[<code>1.5.2</code>]</td>
+      <td><kbd>v1.5.2</kbd></td>
       <td>
         <ul>
           <li>
 Perimeter defense from the counter-attacking enemy is now prerequisite second step towards completion of active objective (AO) and ensues right after the main defending force at current location is eliminated.
           </li>
           <li>
-The time allocated for AO defense has been increased to 15 minutes (+<kbd>1-10</kbd>, as a random number).
+The time allocated for AO defense has been increased to <kbd>15</kbd> minutes (+<kbd>1-10</kbd>, as a random number).
           </li>
         </ul>
       </td>
     </tr>
     <tr>
-      <td>[<code>1.5.1</code>]</td>
+      <td><kbd>v1.5.1</kbd></td>
       <td>
         <ul>
           <li>
@@ -411,7 +411,7 @@ Enabled the squad management menu, using which players can now switch squads whi
       </td>
     </tr>
     <tr>
-      <td>[<code>1.5</code>]</td>
+      <td><kbd>1.5</kbd></td>
       <td>
         <ul>
           <li>
