@@ -14,7 +14,7 @@ This document summarizes information available from the <a href="https://github.
       <td valign="top">
         <ul>
           <li>
-Medics are now awarded 2 points for reviving fallen teammates (<a href="https://github.com/TEHGAM/RW2/issues/288">#288</a>).
+Medics are now awarded <kbd>2</kbd> points for reviving fallen teammates (<a href="https://github.com/TEHGAM/RW2/issues/288">#288</a>).
           </li>
           <li>
 During AO defense, among helicopters at their disposal the enemy forces now have only two Kajmans.
@@ -33,7 +33,7 @@ Our branch of <a href="https://bitbucket.org/ahoyworld/aw-i-a-2">Invade &amp; An
       <td align="right" valign="top">
         <dl>
           <dd><sup>Current&nbsp;version</sup><br><kbd>v3.4.3</kbd></dd>
-          <dd><sup>Updated&nbsp;on</sup><br>01.18.2015</dd>
+          <dd><sup>Updated&nbsp;on</sup><br><tt>01.18.2015</tt></dd>
           <dd><sup>Shipping&nbsp;leader</sup><br><a href="https://github.com/tym32167">tym32167</a></dd>
           <dd><sup>Chnagelog&nbsp;by</sup><br><a href="https://github.com/Tourorist">Tourorist</a></dd>
         </dl>
@@ -224,7 +224,7 @@ Removed all dependencies on third-party extensions, thus leaving only the option
       <td>
         <ul>
           <li>
-Updated the player revival script to [<code>v0.98</code>].
+Updated the player revival script to <kbd>v0.98</kbd>.
           </li>
         </ul>
       </td>
@@ -234,7 +234,7 @@ Updated the player revival script to [<code>v0.98</code>].
       <td>
         <ul>
           <li>
-Changed most mission scripts in connection with the upgrade of base <a href="http://www.ahoyworld.co.uk/topic/726-aw-invade-annex-changelog-and-download/">Invade &amp; Annex</a> to  <kbd>v2.77</kbd>.
+Changed most mission scripts in connection with the upgrade of base <a href="http://www.ahoyworld.co.uk/topic/726-aw-invade-annex-changelog-and-download/">Invade &amp; Annex</a> to <kbd>v2.77</kbd>:
             <ul>
               <li>
                 <p>
@@ -263,10 +263,10 @@ Added scripts regulating the <a href="https://en.wikipedia.org/wiki/Garbage_coll
       <td>
         <ul>
           <li>
-Marked 19 remote locations of the map, where players can find auxiliary ATV quad bikes.
+Marked <kbd>19</kbd> remote locations of the map, where players can find auxiliary ATV quad bikes.
             <ul>
               <li>
-Now, when players are lost or left behind at a location outside the base and without means of transportation—instead of placing a request for evacuation—they can reach the nearest marked location and drive away on their own. Additional quad bikes appear there once every 5 seconds.
+Now, when players are lost or left behind at a location outside the base and without means of transportation—instead of placing a request for evacuation—they can reach the nearest marked location and drive away on their own. Additional quad bikes appear there once every <kbd>5</kbd> seconds.
               </li>
             </ul>
           </li>
@@ -287,7 +287,7 @@ Arsenal is no longer available through cargo <a href="http://en.wikipedia.org/wi
 By popular demand, returned the option to completely turn off grass rendering.
           </li>
           <li>
-Increased the chance of radio tower being enclosed by minefield up to <kbd>90%</kbd>.
+Increased the chance of radio tower being enclosed by minefield up to <kbd>90</kbd> percent.
           </li>
         </ul>
       </td>
@@ -297,7 +297,7 @@ Increased the chance of radio tower being enclosed by minefield up to <kbd>90%</
       <td>
         <ul>
           <li>
-Disabled <a href="https://ru.wikipedia.org/wiki/Тепловизор">thermal sights</a> for small arms and light weapons. From now on, this mode is reserved for built-in scopes in vehicles and aircraft, and available to infantry only through <a href="http://en.wikipedia.org/wiki/Laser_designator">laser designator</a>.
+Disabled <a href="https://en.wikipedia.org/wiki/Thermographic_camera">thermal sights</a> for small arms and light weapons. From now on, this mode is reserved for built-in scopes in vehicles and aircraft, and available to infantry only through <a href="http://en.wikipedia.org/wiki/Laser_designator">laser designator</a>.
           </li>
           <li>
 Removed the in-game option to completely turn off grass rendering.
@@ -316,10 +316,10 @@ Resolved all known issues with the squad management script.
 Added a semi-autonomous <a href="http://forums.bistudio.com/showthread.php?148959-BTC-TK-punishment-script">TK punishment</a> script, in support of the corresponding item of <a href="https://github.com/TEHGAM/RW2/wiki/RW:-Rules">server rules</a>.
             <ul>
               <li>
-2 penalties — initially, after getting punished on two separate occasions by team killed player(s), the perpetrator is formally warned and reminded of the prohibited nature of such actions.
+<kbd>2</kbd> penalties — initially, after getting punished on two separate occasions by team killed player(s), the perpetrator is formally warned and reminded of the prohibited nature of such actions.
               </li>
               <li>
-10 penalties — upon reaching this mark, the player is punished with a full lockout of controls—character, as well as game—where the only way to exit game is by ending its process through the task manager. This punishment persists for the entire duration of current session, all the way up to mission restart. In other words, receiving 10 penalties from fellow players is equal in effect to getting a temporary ban from administrator.
+<kbd>10</kbd> penalties — upon reaching this mark, the player is punished with a full lockout of controls—character, as well as game—where the only way to exit game is by ending its process through the task manager. This punishment persists for the entire duration of current session, all the way up to mission restart. In other words, receiving <kbd>10</kbd> penalties from fellow players is equal in effect to getting a temporary ban from administrator.
               </li>
             </ul>
           </li>
@@ -330,7 +330,7 @@ Arsenal is now available at any time through the ammunition-carrying cargo truck
 Fixed one more bug related to the duplication of squad management menu.
           </li>
           <li>
-Removed the spectator mode for some administrators — <a href="http://www.tehgam.com/memberlist.php?mode=viewprofile&u=159">Cleric</a>, <a href="http://www.tehgam.com/memberlist.php?mode=viewprofile&u=66">[K]STELS</a> and <a href="http://www.tehgam.com/memberlist.php?mode=viewprofile&u=2">mexan</a> - who had their GUID's protected.
+Removed the spectator mode for some administrators—<a href="http://www.tehgam.com/memberlist.php?mode=viewprofile&u=159">Cleric</a>, <a href="http://www.tehgam.com/memberlist.php?mode=viewprofile&u=66">[K]STELS</a> and <a href="http://www.tehgam.com/memberlist.php?mode=viewprofile&u=2">mexan</a>—who had their GUID's protected.
           </li>
         </ul>
       </td>
@@ -343,7 +343,7 @@ Removed the spectator mode for some administrators — <a href="http://www.tehga
 Increased the number of opponents (<a href="https://en.wikipedia.org/wiki/Artificial_intelligence_(video_games)">AI</a>) in the ranks of AO defenders and as part of a counter-attacking force, populating the mission area during its capture and a subsequent defense.
           </li>
           <li>
-Increased the probability of a minefield occurrence near the AO radio tower from <kbd>50%</kbd> to <kbd>80%</kbd>.
+Increased the probability of a minefield occurrence near the AO radio tower from <kbd>50</kbd> to <kbd>80</kbd> percent.
           </li>
           <li>
 Squad management is no longer tied to a physical object and is now available everywhere from the mouse scroll menu.
