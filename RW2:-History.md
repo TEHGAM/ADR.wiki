@@ -1,7 +1,6 @@
 <p>
 This document summarizes information available from the <a href="https://github.com/TEHGAM/RW2/commits/master">commit log</a> of master branch, in a more concise and easier to read form.
 </p>
-
 <table>
   <thead>
     <tr>
@@ -12,6 +11,45 @@ This document summarizes information available from the <a href="https://github.
   <tbody>
     <tr>
       <td valign="top">
+        <ul>
+          <li>
+Resolved a conflict with the inventory saving function (<a href="https://github.com/TEHGAM/RW2/issues/293">#293</a>).
+          </li>
+          <li>
+Introduced a restriction on the use of Zeus camps.
+          </li>
+          <li>
+Sling loading is now performed by the <a href="http://www.armaholic.com/page.php?id=19751">Bob_Gneus's script</a>.
+          </li>
+          <li>
+Changed the spawn location of side mission rewards (<a href="https://github.com/TEHGAM/RW2/issues/334">#334</a>).
+          </li>
+        </ul>
+      </td>
+      <td align="right" valign="top">
+        <dl>
+          <dd><sup>Current&nbsp;version</sup><br><kbd>v3.4.4</kbd></dd>
+          <dd><sup>Updated&nbsp;on</sup><br><tt>01.25.2015</tt></dd>
+          <dd><sup>Shipping&nbsp;leader</sup><br><a href="https://github.com/tym32167">tym32167</a></dd>
+          <dd><sup>Chnagelog&nbsp;by</sup><br><a href="https://github.com/Tourorist">Tourorist</a></dd>
+        </dl>
+      </td>
+    </tr>
+  </tbody>
+</table>
+<h3>Version history</h3>
+<p>Here you can find information on past releases. The list is sorted in reverse chronological order.</p>
+<table>
+  <thead>
+    <tr>
+      <th align="left">Version</th>
+      <th align="left">&nbsp;&nbsp;&nbsp;Changes</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><kbd>v3.4.3</kbd></td>
+      <td>
         <ul>
           <li>
 Medics are now awarded <kbd>2</kbd> points for reviving fallen teammates (<a href="https://github.com/TEHGAM/RW2/issues/288">#288</a>).
@@ -30,28 +68,7 @@ Our branch of <a href="https://bitbucket.org/ahoyworld/aw-i-a-2">Invade &amp; An
           </li>
         </ul>
       </td>
-      <td align="right" valign="top">
-        <dl>
-          <dd><sup>Current&nbsp;version</sup><br><kbd>v3.4.3</kbd></dd>
-          <dd><sup>Updated&nbsp;on</sup><br><tt>01.18.2015</tt></dd>
-          <dd><sup>Shipping&nbsp;leader</sup><br><a href="https://github.com/tym32167">tym32167</a></dd>
-          <dd><sup>Chnagelog&nbsp;by</sup><br><a href="https://github.com/Tourorist">Tourorist</a></dd>
-        </dl>
-      </td>
     </tr>
-  </tbody>
-</table>
-
-<h3>Version history</h3>
-<p>Here you can find information on past releases. The list is sorted in reverse chronological order.</p>
-<table>
-  <thead>
-    <tr>
-      <th align="left">Version</th>
-      <th align="left">&nbsp;&nbsp;&nbsp;Changes</th>
-    </tr>
-  </thead>
-  <tbody>
     <tr>
       <td><kbd>v3.4.2</kbd></td>
       <td>
@@ -425,7 +442,6 @@ Added the <a href="https://github.com/TEHGAM/RW2/tree/master/co40_Invade_Annex_2
     </tr>
   </tbody>
 </table>
-
 <blockquote>
 The project uses semantic versioning (<a href="http://semver.org/">SemVer</a>) for numbering of public releases.
 </blockquote>
