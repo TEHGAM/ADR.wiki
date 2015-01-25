@@ -24,6 +24,9 @@ Sling loading is now performed by the <a href="http://www.armaholic.com/page.php
           <li>
 Changed the spawn location of side mission rewards (<a href="https://github.com/TEHGAM/RW2/issues/334">#334</a>).
           </li>
+          <li>
+Added quad bikes to the nearby port; placed aircraft repair pads on the airfields of Feres, Therisa and the runway of lake Almyra.
+          </li>
         </ul>
       </td>
       <td align="right" valign="top">
