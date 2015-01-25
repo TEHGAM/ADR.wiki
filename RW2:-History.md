@@ -131,7 +131,7 @@ Added three new helicopters from the official DLC.
 Moved the main resupply crates inside the terminal.
           </li>
           <li>
-Enabled the <a href="http://www.rtdynamics.com/">RotorLib</a> library on the server.
+Enabled the <a href="http://www.rtdynamics.com/">RotorLib</a> library.
           </li>
         </ul>
       </td>
