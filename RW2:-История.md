@@ -1,7 +1,6 @@
 <p>
 Данный документ представляет информацию доступную из <a href="https://github.com/TEHGAM/RW2/commits/master">ленты изменений</a>, в сжатом и более легком для чтения формате.
 </p>
-
 <table>
   <thead>
     <tr>
@@ -12,6 +11,47 @@
   <tbody>
     <tr>
       <td valign="top">
+        <ul>
+          <li>
+Разрешён конфликт функции сохранения инвентаря (<a href="https://github.com/TEHGAM/RW2/issues/293">#293</a>).
+          </li>
+          <li>
+Установлен запрет на использование Зевс палаток.
+          </li>
+          <li>
+Крепление стропами теперь выполняется <a href="http://www.armaholic.com/page.php?id=20530">скриптом от Bob_Gneu</a>.
+          </li>
+          <li>
+Изменили местоположение наградной техники (<a href="https://github.com/TEHGAM/RW2/issues/334">#334</a>).
+          </li>
+        </ul>
+      </td>
+      <td align="right" valign="top">
+        <dl>
+          <dd><sup>Текущая версия</sup><br><kbd>v3.4.4</kbd></dd>
+          <dd><sup>Дата обновления</sup><br><tt>25.01.2015</tt></dd>
+          <dd><sup>Автор сборки</sup><br><a href="https://github.com/tym32167">tym32167</a></dd>
+          <dd><sup>Журнализация</sup><br><a href="https://github.com/Tourorist">Tourorist</a></dd>
+        </dl>
+      </td>
+    </tr>
+  </tbody>
+</table>
+<h3>История обновлений</h3>
+<p>
+Здесь вы можете найти информацию о прошлых выпусках. Список отсортирован в обратном хронологическом порядке.
+</p>
+<table>
+  <thead>
+    <tr>
+      <th align="left">Версия</th>
+      <th align="left">&nbsp;&nbsp;&nbsp;Изменения</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><kbd>v3.4.3</kbd></td>
+      <td>
         <ul>
           <li>
 Медики теперь получают <kbd>2</kbd> очка за возрождение товарищей по команде (<a href="https://github.com/TEHGAM/RW2/issues/288">#288</a>).
@@ -30,31 +70,7 @@
           </li>
         </ul>
       </td>
-      <td align="right" valign="top">
-        <dl>
-          <dd><sup>Текущая версия</sup><br><kbd>v3.4.3</kbd></dd>
-          <dd><sup>Дата обновления</sup><br><tt>18.01.2015</tt></dd>
-          <dd><sup>Автор сборки</sup><br><a href="https://github.com/tym32167">tym32167</a></dd>
-          <dd><sup>Журнализация</sup><br><a href="https://github.com/Tourorist">Tourorist</a></dd>
-        </dl>
-      </td>
     </tr>
-  </tbody>
-</table>
-
-<h3>История обновлений</h3>
-<p>
-Здесь вы можете найти информацию о прошлых выпусках. Список отсортирован в обратном хронологическом порядке.
-</p>
-
-<table>
-  <thead>
-    <tr>
-      <th align="left">Версия</th>
-      <th align="left">&nbsp;&nbsp;&nbsp;Изменения</th>
-    </tr>
-  </thead>
-  <tbody>
     <tr>
       <td><kbd>v3.4.2</kbd></td>
       <td>
@@ -428,7 +444,6 @@
     </tr>
   </tbody>
 </table>
-
 <blockquote>
 Проект использует семантическое версионирование (<a href="http://semver.org/lang/ru/">SemVer</a>) для нумерации публичных выпусков.
 </blockquote>
