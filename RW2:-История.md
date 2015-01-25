@@ -133,7 +133,7 @@
 Перенесли ящики со снаряжением и экипировкой для игроков в терминал.
           </li>
           <li>
-Добавили библиотеку <a href="http://www.rtdynamics.com/">RotorLib</a> на сервер.
+Добавили библиотеку <a href="http://www.rtdynamics.com/">RotorLib</a>.
           </li>
         </ul>
       </td>
