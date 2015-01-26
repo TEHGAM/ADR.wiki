@@ -15,4 +15,4 @@ The following ten articles outline the general rules of conduct expected and req
 
 > Even by adhering to just the general rules listed above you can be 99% sure that you won't ever get into trouble on any of our servers. Enjoy the game!
 
-<p align="center"><sub>[последнее обновление: <strong><tt>25.01.2015</tt></strong>]</sub></p>
+<p align="center"><sub>[ date of last revision: <strong><tt>01.25.2015</tt></strong>]</sub></p>
