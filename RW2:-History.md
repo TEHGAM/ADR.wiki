@@ -1,5 +1,5 @@
 <p>
-This document summarizes information available from the <a href="https://github.com/TEHGAM/RW2/commits/master">commit log</a> of master branch, in a more concise and easier to read form.
+This document summarizes information available from the <a href="https://github.com/TEHGAM/RW2/commits/master">commit log</a> of master branch in a more concise and easier to read form.
 </p>
 <table>
   <thead>
