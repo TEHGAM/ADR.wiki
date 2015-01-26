@@ -234,7 +234,7 @@ Lifted restriction on the use of thermal imaging modes on Titan launchers, rever
 Allowed the use of mortars.
            </li>
            <li>
-Removed all dependencies on third-party extensions, thus leaving only the optional <a href="http://www.armaholic.com/page.php?id=6231">CBA</a>, <a href="http://www.armaholic.com/page.php?id=22150">JSRS</a> and <a href="http://www.armaholic.com/page.php?id=20816">VTS</a> add-ons.
+Removed all dependencies on third-party extensions, thus leaving only the optional <a href="http://www.armaholic.com/page.php?id=6231">CBA</a>, <a href="http://www.armaholic.com/page.php?id=22150">JSRS</a> and <a href="http://www.armaholic.com/page.php?id=20816">VTS</a> addons.
            </li>
         </ul>
       </td>
