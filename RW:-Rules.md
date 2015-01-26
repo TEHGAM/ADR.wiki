@@ -1,4 +1,4 @@
-The following ten articles outline the general rules of conduct expected and required from all players participating on our—as well as the related—lineup of game servers, under the project's umbrella.
+The following ten articles outline the general rules of conduct expected and required from all players participating on our—as well as the related—lineup of game servers under the project's umbrella.
 
 | #    | The rule
 | :--- | :-------
