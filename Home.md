@@ -19,8 +19,8 @@
     </td>
   </tr>
   <tr valign="top">
-    <td><a href="/TEHGAM/RW2/wiki/RW2:-История"><strong>История</strong></a>: журнал изменений документируюший выпуски Annex Дone Right.</td>
-    <td><a href="/TEHGAM/RW2/wiki/RW2:-History"><strong>History</strong></a>: the changelog documenting Annex Дone Right releases.</td>
+    <td><a href="/TEHGAM/RW2/wiki/RW2:-История"><strong>История</strong></a>: журнал изменений документируюший выпуски нашей миссии.</td>
+    <td><a href="/TEHGAM/RW2/wiki/RW2:-History"><strong>History</strong></a>: a changelog documenting the releases of our mission.</td>
   </tr>
   <tr>
     <td scope="rowgroup" rowspan="3"><kbd>T#</kbd></td>
