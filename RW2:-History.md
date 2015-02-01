@@ -109,10 +109,7 @@ Added a ground decal highlighting the vehicle repair spot behind the base termin
       <td>
         <ul>
           <li>
-Expanded the player safe zone at home base (modified by <a href="https://github.com/Noart537">Noart</a>).
-          </li>
-          <li>
-The number of crew members and passengers now displays correctly — this fix, along with the other changes in <kbd>v3.4</kbd> (mentioned below) were contributed by <a href="https://github.com/PR9INICHEK">PR9INICHEK</a>.
+Fixed the display of information about crew members and passengers in a vehicle — this, along with other changes in <kbd>v3.4</kbd> (mentioned below) were contributed by <a href="https://github.com/PR9INICHEK">PR9INICHEK</a>.
           </li>
           <li>
 Introduced a restriction on the use of helicopter slings to load resupply crates.
