@@ -1,5 +1,5 @@
 <p>
-Данный документ представляет информацию доступную из <a href="https://github.com/TEHGAM/RW2/commits/master">ленты изменений</a> в сжатом и более легком для чтения формате.
+Данный документ представляет информацию доступную из <a href="https://github.com/TEHGAM/ADR/commits/master">ленты изменений</a> в сжатом и более легком для чтения формате.
 </p>
 <table>
   <thead>
@@ -13,7 +13,7 @@
       <td valign="top">
         <ul>
           <li>
-Разрешён конфликт функции сохранения инвентаря (<a href="https://github.com/TEHGAM/RW2/issues/293">#293</a>).
+Разрешён конфликт функции сохранения инвентаря (<a href="https://github.com/TEHGAM/ADR/issues/293">#293</a>).
           </li>
           <li>
 Установлен запрет на использование Зевс палаток.
@@ -22,7 +22,7 @@
 Крепление стропами теперь выполняется <a href="http://www.armaholic.com/page.php?id=20530">скриптом от Bob_Gneu</a>.
           </li>
           <li>
-Изменили местоположение наградной техники (<a href="https://github.com/TEHGAM/RW2/issues/334">#334</a>).
+Изменили местоположение наградной техники (<a href="https://github.com/TEHGAM/ADR/issues/334">#334</a>).
           </li>
           <li>
 Добавили квадроциклы в близлежащий порт; разместили авиаремонтные площадки на аэродромах близ Ферес, Териса и на полосе озера Альмира.
@@ -57,7 +57,7 @@
       <td>
         <ul>
           <li>
-Медики теперь получают <kbd>2</kbd> очка за возрождение товарищей по команде (<a href="https://github.com/TEHGAM/RW2/issues/288">#288</a>).
+Медики теперь получают <kbd>2</kbd> очка за возрождение товарищей по команде (<a href="https://github.com/TEHGAM/ADR/issues/288">#288</a>).
           </li>
           <li>
 При защите основной точки, у врага среди вертолетов в наличии теперь только два Каймана.
@@ -66,10 +66,10 @@
 Застава Сагониси теперь является одним из возможных местоположений для дополнительных заданий.
           </li>
           <li>
-Обновили скрипт управленя дальностью отображения и прорисовки (<a href="http://www.armaholic.com/page.php?id=19751">TAW_VD</a>) до <kbd>v1.4</kbd>, скрипт очистки мусора до <kbd>v1.9</kbd> (<a href="https://github.com/TEHGAM/RW2/issues/290">#290</a>).
+Обновили скрипт управленя дальностью отображения и прорисовки (<a href="http://www.armaholic.com/page.php?id=19751">TAW_VD</a>) до <kbd>v1.4</kbd>, скрипт очистки мусора до <kbd>v1.9</kbd> (<a href="https://github.com/TEHGAM/ADR/issues/290">#290</a>).
           </li>
           <li>
-Наше ответвление <a href="https://bitbucket.org/ahoyworld/aw-i-a-2">Invade &amp; Annex</a> теперь имеет собственное название — Annex Дone Right (<a href="https://github.com/TEHGAM/RW2/issues/310">#310</a>).
+Наше ответвление <a href="https://bitbucket.org/ahoyworld/aw-i-a-2">Invade &amp; Annex</a> теперь имеет собственное название — Annex Дone Right (<a href="https://github.com/TEHGAM/ADR/issues/310">#310</a>).
           </li>
         </ul>
       </td>
@@ -79,10 +79,10 @@
       <td>
         <ul>
           <li>
-Передвинули грузовики HEMTT таким образом, чтобы они друг друга не взрывали при их появлении (<a href="https://github.com/TEHGAM/RW2/issues/323">#323</a>).
+Передвинули грузовики HEMTT таким образом, чтобы они друг друга не взрывали при их появлении (<a href="https://github.com/TEHGAM/ADR/issues/323">#323</a>).
           </li>
           <li>
-Добавили <a href="http://www.armaholic.com/page.php?id=27757">меню контроля турелей</a>, которое дает пилотам вертолетов возможность блокировать стрельбу из боковых пулемётов (<a href="https://github.com/TEHGAM/RW2/issues/322">#322</a>).
+Добавили <a href="http://www.armaholic.com/page.php?id=27757">меню контроля турелей</a>, которое дает пилотам вертолетов возможность блокировать стрельбу из боковых пулемётов (<a href="https://github.com/TEHGAM/ADR/issues/322">#322</a>).
           </li>
           <li>
 Поправили встроенный адрес Тимспика.
@@ -95,13 +95,13 @@
       <td>
         <ul>
           <li>
-Решен критический баг связанный с дублированием имен пассажиров техники (<a href="https://github.com/TEHGAM/RW2/issues/303">#303</a>).
+Решен критический баг связанный с дублированием имен пассажиров техники (<a href="https://github.com/TEHGAM/ADR/issues/303">#303</a>).
           </li>
           <li>
-Расширена зона безопасности на базе, до авиационных ангаров включительно (<a href="https://github.com/TEHGAM/RW2/issues/2">#2</a>).
+Расширена зона безопасности на базе, до авиационных ангаров включительно (<a href="https://github.com/TEHGAM/ADR/issues/2">#2</a>).
           </li>
           <li>
-Добавлена разметка транспортной рем площадки за терминалом базы (<a href="https://github.com/TEHGAM/RW2/issues/307">#307</a>).
+Добавлена разметка транспортной рем площадки за терминалом базы (<a href="https://github.com/TEHGAM/ADR/issues/307">#307</a>).
           </li>
         </ul>
       </td>
@@ -332,7 +332,7 @@
       <td>
         <ul>
           <li>
-Добавлен полуавтономный <a href="http://forums.bistudio.com/showthread.php?148959-BTC-TK-punishment-script">скрипт наказания</a> игроков за убийство своих (TK), в поддержку соответствующего пункта <a href="https://github.com/TEHGAM/RW2/wiki/RW: Правила">правил сервера</a>.
+Добавлен полуавтономный <a href="http://forums.bistudio.com/showthread.php?148959-BTC-TK-punishment-script">скрипт наказания</a> игроков за убийство своих (TK), в поддержку соответствующего пункта <a href="https://github.com/TEHGAM/ADR/wiki/Правила">правил сервера</a>.
             <ul>
               <li>
 После первых <kbd>2</kbd>-ух наказаний другими игроками, скрипт сперва предупредит нарушителя в виде сообщения о запретных действиях.
@@ -437,7 +437,7 @@
 Скрипт возрождения заменён на <a href="http://www.armaholic.com/page.php?id=18955">=BTC=_revive</a>.
           </li>
           <li>
-Добавлено меню управления отрядами <a href="https://github.com/TEHGAM/RW2/tree/master/co40_Invade_Annex_2_77.Altis/scripts/DOM_squad">DOM_squad</a>.
+Добавлено меню управления отрядами <a href="https://github.com/TEHGAM/ADR/tree/master/Annex_Done_Right.Altis/scripts/DOM_squad">DOM_squad</a>.
           </li>
         </ul>
       </td>
