@@ -1,5 +1,5 @@
 <p>
-This document summarizes information available from the <a href="https://github.com/TEHGAM/RW2/commits/master">commit log</a> of master branch in a more concise and easier to read form.
+This document summarizes information available from the <a href="https://github.com/TEHGAM/ADR/commits/master">commit log</a> of master branch in a more concise and easier to read form.
 </p>
 <table>
   <thead>
@@ -13,7 +13,7 @@ This document summarizes information available from the <a href="https://github.
       <td valign="top">
         <ul>
           <li>
-Resolved a conflict with the inventory saving function (<a href="https://github.com/TEHGAM/RW2/issues/293">#293</a>).
+Resolved a conflict with the inventory saving function (<a href="https://github.com/TEHGAM/ADR/issues/293">#293</a>).
           </li>
           <li>
 Introduced a restriction on the use of Zeus camps.
@@ -22,7 +22,7 @@ Introduced a restriction on the use of Zeus camps.
 Sling loading is now performed by the <a href="http://www.armaholic.com/page.php?id=19751">Bob_Gneus's script</a>.
           </li>
           <li>
-Changed the spawn location of side mission rewards (<a href="https://github.com/TEHGAM/RW2/issues/334">#334</a>).
+Changed the spawn location of side mission rewards (<a href="https://github.com/TEHGAM/ADR/issues/334">#334</a>).
           </li>
           <li>
 Added quad bikes to the nearby port; placed aircraft repair pads on the airfields of Feres, Therisa and the runway of lake Almyra.
@@ -55,7 +55,7 @@ Added quad bikes to the nearby port; placed aircraft repair pads on the airfield
       <td>
         <ul>
           <li>
-Medics are now awarded <kbd>2</kbd> points for reviving fallen teammates (<a href="https://github.com/TEHGAM/RW2/issues/288">#288</a>).
+Medics are now awarded <kbd>2</kbd> points for reviving fallen teammates (<a href="https://github.com/TEHGAM/ADR/issues/288">#288</a>).
           </li>
           <li>
 During AO defense, among helicopters at their disposal the enemy forces now have only two Kajmans.
@@ -64,10 +64,10 @@ During AO defense, among helicopters at their disposal the enemy forces now have
 Sagonisi Outpost is now among the possible locations for side mission occurence.
           </li>
           <li>
-Updated the view distance script (<a href="http://www.armaholic.com/page.php?id=19751">TAW_VD</a>) to <kbd>v1.4</kbd>, garbage collection script to <kbd>v1.9</kbd> (<a href="https://github.com/TEHGAM/RW2/issues/290">#290</a>).
+Updated the view distance script (<a href="http://www.armaholic.com/page.php?id=19751">TAW_VD</a>) to <kbd>v1.4</kbd>, garbage collection script to <kbd>v1.9</kbd> (<a href="https://github.com/TEHGAM/ADR/issues/290">#290</a>).
           </li>
           <li>
-Our branch of <a href="https://bitbucket.org/ahoyworld/aw-i-a-2">Invade &amp; Annex</a> now has a proper name — Annex Дone Right (<a href="https://github.com/TEHGAM/RW2/issues/310">#310</a>).
+Our branch of <a href="https://bitbucket.org/ahoyworld/aw-i-a-2">Invade &amp; Annex</a> now has a proper name — Annex Дone Right (<a href="https://github.com/TEHGAM/ADR/issues/310">#310</a>).
           </li>
         </ul>
       </td>
@@ -77,10 +77,10 @@ Our branch of <a href="https://bitbucket.org/ahoyworld/aw-i-a-2">Invade &amp; An
       <td>
         <ul>
           <li>
-Repositioned the HEMTT trucks in such a way, to avoid them colliding with one another and exploding upon respawn (<a href="https://github.com/TEHGAM/RW2/issues/323">#323</a>).
+Repositioned the HEMTT trucks in such a way, to avoid them colliding with one another and exploding upon respawn (<a href="https://github.com/TEHGAM/ADR/issues/323">#323</a>).
           </li>
           <li>
-Added the menu for <a href="http://www.armaholic.com/page.php?id=27757">controlling turret safety</a>, which allows helicopter pilots to restrict the use mounted MGs (<a href="https://github.com/TEHGAM/RW2/issues/322">#322</a>).
+Added the menu for <a href="http://www.armaholic.com/page.php?id=27757">controlling turret safety</a>, which allows helicopter pilots to restrict the use mounted MGs (<a href="https://github.com/TEHGAM/ADR/issues/322">#322</a>).
           </li>
           <li>
 Updated the embedded TeamSpeak address.
@@ -93,13 +93,13 @@ Updated the embedded TeamSpeak address.
       <td>
         <ul>
           <li>
-Resolved a critical bug related to mirroring of passenger names in vehicles (<a href="https://github.com/TEHGAM/RW2/issues/303">#303</a>).
+Resolved a critical bug related to mirroring of passenger names in vehicles (<a href="https://github.com/TEHGAM/ADR/issues/303">#303</a>).
           </li>
           <li>
-Widened the safe zone around base, to include the area of nearby aircraft hangars (<a href="https://github.com/TEHGAM/RW2/issues/2">#2</a>).
+Widened the safe zone around base, to include the area of nearby aircraft hangars (<a href="https://github.com/TEHGAM/ADR/issues/2">#2</a>).
           </li>
           <li>
-Added a ground decal highlighting the vehicle repair spot behind the base terminal (<a href="https://github.com/TEHGAM/RW2/issues/307">#307</a>).
+Added a ground decal highlighting the vehicle repair spot behind the base terminal (<a href="https://github.com/TEHGAM/ADR/issues/307">#307</a>).
           </li>
         </ul>
       </td>
@@ -330,7 +330,7 @@ Resolved all known issues with the squad management script.
       <td>
         <ul>
           <li>
-Added a semi-autonomous <a href="http://forums.bistudio.com/showthread.php?148959-BTC-TK-punishment-script">TK punishment</a> script, in support of the corresponding item of <a href="https://github.com/TEHGAM/RW2/wiki/RW:-Rules">server rules</a>.
+Added a semi-autonomous <a href="http://forums.bistudio.com/showthread.php?148959-BTC-TK-punishment-script">TK punishment</a> script, in support of the corresponding item of <a href="https://github.com/TEHGAM/ADR/wiki/RW:-Rules">server rules</a>.
             <ul>
               <li>
 <kbd>2</kbd> penalties — initially, after getting punished on two separate occasions by team killed player(s), the perpetrator is formally warned and reminded of the prohibited nature of such actions.
@@ -435,7 +435,7 @@ Enabled the squad management menu, using which players can now switch squads whi
 Replaced the revival script with <a href="http://www.armaholic.com/page.php?id=18955">=BTC=_revive</a>.
           </li>
           <li>
-Added the <a href="https://github.com/TEHGAM/RW2/tree/master/co40_Invade_Annex_2_77.Altis/scripts/DOM_squad">DOM_squad</a> script, used for managing squads in-game.
+Added the <a href="https://github.com/TEHGAM/ADR/tree/master/Annex_Done_Right.Altis/scripts/DOM_squad">DOM_squad</a> script, used for managing squads in-game.
           </li>
         </ul>
       </td>
