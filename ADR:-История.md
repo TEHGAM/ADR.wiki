@@ -434,7 +434,7 @@
       <td>
         <ul>
           <li>
-Скрипт возрождения заменён на <a href="http://www.armaholic.com/page.php?id=18955">=BTC=_revive</a> от Giallustio.
+Скрипт возрождения заменён на <a href="http://www.armaholic.com/page.php?id=18955">=BTC=_revive</a> от <a href="http://www.giallustio.altervista.org/">Giallustio</a>.
           </li>
           <li>
 Добавлено меню управления отрядами <a href="https://github.com/TEHGAM/ADR/tree/master/Annex_Done_Right.Altis/scripts/DOM_squad">DOM_squad</a> от Xeno.
