@@ -432,10 +432,10 @@ Enabled the squad management menu, using which players can now switch squads whi
       <td>
         <ul>
           <li>
-Replaced the revival script with <a href="http://www.armaholic.com/page.php?id=18955">=BTC=_revive</a>.
+Replaced the revival script with <a href="http://www.armaholic.com/page.php?id=18955">=BTC=_revive</a> from Giallustio.
           </li>
           <li>
-Added the <a href="https://github.com/TEHGAM/ADR/tree/master/Annex_Done_Right.Altis/scripts/DOM_squad">DOM_squad</a> script, used for managing squads in-game.
+Added the <a href="https://github.com/TEHGAM/ADR/tree/master/Annex_Done_Right.Altis/scripts/DOM_squad">DOM_squad</a> script from Xeno, used for managing squads in-game.
           </li>
         </ul>
       </td>
