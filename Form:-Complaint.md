@@ -1,4 +1,4 @@
-To expedite and simplify the review process, only statements compiled using the following format will be accepted by <abbr title="TEHGAM.COM: Arma 3 Community">TEHGAM</abbr> administration. Use this form to [file a complaint](http://www.tehgam.com/viewforum.php?f=60) against a specific player or a group of players about any possible [[rule violations|RW:-Rules]] that you might have witnessed during play on [our servers](http://mon.tehgam.com/).
+To expedite and simplify the review process, only statements compiled using the following format will be accepted by <abbr title="TEHGAM.COM: Arma 3 Community">TEHGAM</abbr> administration. Use this form to [file a complaint](http://www.tehgam.com/viewforum.php?f=60) against a specific player or a group of players about any possible [[rule violations|Rules]] that you might have witnessed during play on [our servers](http://mon.tehgam.com/).
 
 | Field          | Entry
 | :------------- | :-----
