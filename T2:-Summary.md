@@ -1,4 +1,4 @@
-| Name           | TEHGAM 2 (www.tehgam.com) [RU]
+| Name           | `TEHGAM 2 [PvE] (www.tehgam.com) [RU]`
 | :------------- | :------------------------------
 | IP address     | <kbd>server2.tehgam.com:2302</kbd>
 | Slots          | 35
