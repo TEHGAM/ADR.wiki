@@ -157,7 +157,7 @@ Corrected an error in message formatting of the respawn screen (spotted by <a hr
       <td>
         <ul>
           <li>
-Integrated the <a href="http://www.armaholic.com/page.php?id=27039">Laser designation script</a> for vehicles (authored by <a href="https://github.com//ussrlongbow">Longbow</a>).
+Integrated the <a href="http://www.armaholic.com/page.php?id=27039">Laser designation script</a> for vehicles (authored by <a href="https://github.com//ussrlongbow">longbow</a>).
           </li>
           <li>
 Disabled the artillery computer on mortars.
