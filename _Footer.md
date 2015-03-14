@@ -8,10 +8,10 @@
   <img src="https://raw.githubusercontent.com/Tourorist/TPS/master/cc.png" alt="Attribution" width="12" height="12" border="0">
 </a> <abbr title="a portmanteau of Tourist and Terrorist">Tourorist</abbr> for **[TEHGAM](http://www.tehgam.com/)** community, based on the work of&nbsp;&nbsp;:hurtrealbad:
 <a href="http://www.tehgam.com/memberlist.php?mode=viewprofile&u=66">
-<sub>STELS</sub></a>
+<sub>[K]STELS</sub></a>
 &nbsp;:godmode:
 <a href="https://github.com/tym32167">
 <sub>tym32167</sub></a>
 &nbsp;:suspect:
 <a href="https://github.com/vosur">
-<sub>vosur</sub></a>
+<sub>[SO]vosur</sub></a>
