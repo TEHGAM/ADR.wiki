@@ -13,26 +13,32 @@ This document summarizes information available from the <a href="https://github.
       <td valign="top">
         <ul>
           <li>
-Resolved a conflict with the inventory saving function (<a href="https://github.com/TEHGAM/ADR/issues/293">#293</a>).
+Updated Virtual Ammobox System to the latest development version, which also fixes the darkened appearance of item icons (<a href="https://github.com/TEHGAM/ADR/issues/358">#358</a>).
           </li>
           <li>
-Introduced a restriction on the use of Zeus camps.
+The list of possible weather conditions now includes rain and lightning.
           </li>
           <li>
-Sling loading is now performed by the <a href="http://www.armaholic.com/page.php?id=19751">Bob_Gneus's script</a>.
+Resolved the issue with players respawning stuck inside benches at home base (<a href="https://github.com/TEHGAM/ADR/issues/349">#349</a>).
           </li>
           <li>
-Changed the spawn location of side mission rewards (<a href="https://github.com/TEHGAM/ADR/issues/334">#334</a>).
+Removed the duplicate elements of action menu (<a href="https://github.com/TEHGAM/ADR/issues/353">#353</a>).
           </li>
           <li>
-Added quad bikes to the nearby port; placed aircraft repair pads on the airfields of Feres, Therisa and the runway of lake Almyra.
+Added a new transport depot model used for rearmament of vehicles from <a href="https://github.com/BJStevenson">BJStevenson</a> (<a href="https://github.com/TEHGAM/ADR/issues/356">#356</a>).
+          </li>
+          <li>
+Fixed the problem with UAV terminal disappearing from players' inventory upon being revived by medic (<a href="https://github.com/TEHGAM/ADR/issues/351">#351</a>).
+          </li>
+          <li>
+Improved the Bobcat crater removal script (<a href="https://github.com/TEHGAM/ADR/issues/343">#343</a>).
           </li>
         </ul>
       </td>
       <td align="right" valign="top">
         <dl>
-          <dd><sup>Current&nbsp;version</sup><br><kbd>v3.4.4</kbd></dd>
-          <dd><sup>Updated&nbsp;on</sup><br><tt>01.25.2015</tt></dd>
+          <dd><sup>Current&nbsp;version</sup><br><kbd>v3.4.5</kbd></dd>
+          <dd><sup>Updated&nbsp;on</sup><br><tt>03.20.2015</tt></dd>
           <dd><sup>Shipping&nbsp;leader</sup><br><a href="https://github.com/tym32167">tym32167</a></dd>
           <dd><sup>Chnagelog&nbsp;by</sup><br><a href="https://github.com/Tourorist">Tourorist</a></dd>
         </dl>
@@ -50,6 +56,28 @@ Added quad bikes to the nearby port; placed aircraft repair pads on the airfield
     </tr>
   </thead>
   <tbody>
+    <tr>
+      <td><kbd>v3.4.4</kbd></td>
+      <td>
+        <ul>
+          <li>
+Resolved a conflict with the inventory saving function (<a href="https://github.com/TEHGAM/ADR/issues/293">#293</a>).
+          </li>
+          <li>
+Introduced a restriction on the use of Zeus camps.
+          </li>
+          <li>
+Sling loading is now performed by the <a href="http://www.armaholic.com/page.php?id=19751">Bob_Gneus's script</a>.
+          </li>
+          <li>
+Changed the spawn location of side mission rewards (<a href="https://github.com/TEHGAM/ADR/issues/334">#334</a>).
+          </li>
+          <li>
+Added quad bikes to the nearby port; placed aircraft repair pads on the airfields of Feres, Therisa and the runway of lake Almyra.
+          </li>
+        </ul>
+      </td>
+    </tr>
     <tr>
       <td><kbd>v3.4.3</kbd></td>
       <td>
