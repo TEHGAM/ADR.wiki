@@ -13,26 +13,32 @@
       <td valign="top">
         <ul>
           <li>
-Разрешён конфликт функции сохранения инвентаря (<a href="https://github.com/TEHGAM/ADR/issues/293">#293</a>).
+Обновили ящик перевооружения до последней рабочей версии, включающей в себя исправление затемнённых иконок вещей (<a href="https://github.com/TEHGAM/ADR/issues/358">#358</a>).
           </li>
           <li>
-Установлен запрет на использование Зевс палаток.
+Список возможных погодных условий дополнен дождём и молнией.
           </li>
           <li>
-Крепление стропами теперь выполняется <a href="http://www.armaholic.com/page.php?id=20530">скриптом от Bob_Gneu</a>.
+Исправлена проблема с возрождением игроков на базе застрявшими внутри скамеек (<a href="https://github.com/TEHGAM/ADR/issues/349">#349</a>).
           </li>
           <li>
-Изменили местоположение наградной техники (<a href="https://github.com/TEHGAM/ADR/issues/334">#334</a>).
+Убрали дублирующиеся элементы из меню взаимодействия (<a href="https://github.com/TEHGAM/ADR/issues/353">#353</a>).
           </li>
           <li>
-Добавили квадроциклы в близлежащий порт; разместили авиаремонтные площадки на аэродромах близ Ферес, Териса и на полосе озера Альмира.
+Добавили новую модель транспортного депо для перевооружения техники от <a href="https://github.com/BJStevenson">BJStevenson</a> (<a href="https://github.com/TEHGAM/ADR/issues/356">#356</a>).
+          </li>
+          <li>
+Исправили ошибку с исчезновением терминала БПЛА из инвентаря игроков оживлённых медиком (<a href="https://github.com/TEHGAM/ADR/issues/351">#351</a>).
+          </li>
+          <li>
+Улучшили скрипт очистки рытвин Бобкэтом (<a href="https://github.com/TEHGAM/ADR/issues/343">#343</a>).
           </li>
         </ul>
       </td>
       <td align="right" valign="top">
         <dl>
-          <dd><sup>Текущая версия</sup><br><kbd>v3.4.4</kbd></dd>
-          <dd><sup>Дата обновления</sup><br><tt>25.01.2015</tt></dd>
+          <dd><sup>Текущая версия</sup><br><kbd>v3.4.5</kbd></dd>
+          <dd><sup>Дата обновления</sup><br><tt>20.03.2015</tt></dd>
           <dd><sup>Автор сборки</sup><br><a href="https://github.com/tym32167">tym32167</a></dd>
           <dd><sup>Журнализация</sup><br><a href="https://github.com/Tourorist">Tourorist</a></dd>
         </dl>
@@ -52,6 +58,28 @@
     </tr>
   </thead>
   <tbody>
+    <tr>
+      <td><kbd>v3.4.4</kbd></td>
+      <td>
+        <ul>
+          <li>
+Разрешён конфликт функции сохранения инвентаря (<a href="https://github.com/TEHGAM/ADR/issues/293">#293</a>).
+          </li>
+          <li>
+Установлен запрет на использование Зевс палаток.
+          </li>
+          <li>
+Крепление стропами теперь выполняется <a href="http://www.armaholic.com/page.php?id=20530">скриптом от Bob_Gneu</a>.
+          </li>
+          <li>
+Изменили местоположение наградной техники (<a href="https://github.com/TEHGAM/ADR/issues/334">#334</a>).
+          </li>
+          <li>
+Добавили квадроциклы в близлежащий порт; разместили авиаремонтные площадки на аэродромах близ Ферес, Териса и на полосе озера Альмира.
+          </li>
+        </ul>
+      </td>
+    </tr>
     <tr>
       <td><kbd>v3.4.3</kbd></td>
       <td>
