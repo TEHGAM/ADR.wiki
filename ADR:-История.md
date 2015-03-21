@@ -97,7 +97,7 @@
 Обновили скрипт управленя дальностью отображения и прорисовки (<a href="http://www.armaholic.com/page.php?id=19751">TAW_VD</a>) до <kbd>v1.4</kbd>, скрипт очистки мусора до <kbd>v1.9</kbd> (<a href="https://github.com/TEHGAM/ADR/issues/290">#290</a>).
           </li>
           <li>
-Наше ответвление <a href="https://bitbucket.org/ahoyworld/aw-i-a-2">Invade &amp; Annex</a> теперь имеет собственное название — Annex Дone Right (<a href="https://github.com/TEHGAM/ADR/issues/310">#310</a>).
+Наше ответвление <a href="https://bitbucket.org/ahoyworld/aw-i-a-2">Invade &amp; Annex</a> теперь имеет собственное название — Annex Done Right (<a href="https://github.com/TEHGAM/ADR/issues/310">#310</a>).
           </li>
         </ul>
       </td>
