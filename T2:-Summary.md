@@ -7,7 +7,7 @@
 | [Developers](//www.youtube.com/watch?v=8To-6VIJZRE) | <ul><li>[tym32167](/tym32167) – project lead.</li><li>Code – [a11archer](/a11archer), [Noart](/Noart537), [PR9INICHEK](/PR9INICHEK), [Stevenson](/BJStevenson).</li><li>[KaMeG](/KaMeG) & [Tourorist](/Tourorist) – localization into Russian.</li></ul>
 | Addons        | The server doesn't have any required addons, but does allow the following: <ul><li>[Community Base Addons](http://www.armaholic.com/page.php?id=18767) <kbd>RC6</kbd> – platform used by third-party addons.</li><li>[VTS Simple Weapon Resting](http://www.armaholic.com/page.php?id=20816) <kbd>v05</kbd> – [bipod](//en.wikipedia.org/wiki/Bipod) function, toggled by <kbd>Ctrl</kbd>+<kbd>Space</kbd>.</li><li>[JSRS3: DragonFyre](http://www.armaholic.com/page.php?id=27827) <kbd>RC4</kbd> – sound effect enhancements.</li></ul>
 | [TeamSpeak](http://www.teamspeak.com/) | <kbd>TS.TEHGAM.COM</kbd>
-| Monitor        | <kbd>[![](http://cache.www.gametracker.com/server_info/213.21.12.135:2302/b_350_20_FFAD41_E98100_000000_591F11.png)](http://www.gametracker.com/server_info/213.21.12.135:2302/)</kbd>
+| Monitor        | <kbd>[![](http://mon.tehgam.com/mon.php?s=2)](http://mon.tehgam.com/mon.php?s=2)</kbd>
 | Hardware       | <ul><li>[CPU](//en.wikipedia.org/wiki/Central_processing_unit) – [Q9400](http://ark.intel.com/products/35365) at default clock speeds.</li><li>[RAM](//en.wikipedia.org/wiki/Random-access_memory) – 6 GB.</li><li>[OS](//en.wikipedia.org/wiki/Operating_system) – [Windows 8.1](//en.wikipedia.org/wiki/Windows_8.1) (x86-64).</li></ul>
 
 > Welcome to The Second.<br>Please, follow our [[rules|Rules]] and [etiquette](//community.bistudio.com/wiki/Guide_to_Online_Etiquette) of the game.<br>Have a pleasant time!
