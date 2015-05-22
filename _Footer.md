@@ -14,4 +14,4 @@
 <sub>tym32167</sub></a>
 &nbsp;:suspect:
 <a href="https://github.com/vosur">
-<sub>[SO]vosur</sub></a>
+<sub>vosur</sub></a>
