@@ -55,7 +55,7 @@
       </td>
       <td align="right" valign="top">
         <dl>
-          <dd><sup>Текущая версия</sup><br><kbd>v3.4.7.2</kbd></dd>
+          <dd><sup>Текущая версия</sup><br><kbd>v3.4.7</kbd></dd>
           <dd><sup>Дата обновления</sup><br><tt>23.06.2015</tt></dd>
           <dd><sup>Автор сборки</sup><br><a href="https://github.com/tym32167">tym32167</a></dd>
           <dd><sup>Журнализация</sup><br><a href="https://github.com/Tourorist">Tourorist</a></dd>
