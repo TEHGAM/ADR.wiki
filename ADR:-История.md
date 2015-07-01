@@ -127,6 +127,8 @@
           </li>
         </ul>
       </td>
+	</tr>
+	<tr>
       <td><kbd>v3.4.6</kbd></td>
       <td>
         <ul>
