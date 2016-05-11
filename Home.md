@@ -11,7 +11,7 @@
   </tr>
   <tr>
     <td scope="rowgroup" rowspan="2"><kbd>T2</kbd></td>
-    <td valign="top"><a href="/TEHGAM/ADR/wiki/T2:-Сводка">
+    <td valign="top"><a href="/TEHGAM/ADR/wiki/Информация о сервере">
 <strong>Сводка</strong></a>: общие сведения о <abbr title="TEHGAM 2 — Второй">T2</abbr>, его конфигурации, а также об <abbr title="Annex Done Right">ADR</abbr>&nbsp;– официальной миссии сервера и её разработчиках.
     </td>
     <td valign="top"><a href="/TEHGAM/ADR/wiki/T2:-Summary">
