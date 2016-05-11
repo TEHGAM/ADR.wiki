@@ -3,8 +3,8 @@
 <ul>
   <li><strong><abbr title="TEHGAM 2 — Второй">T2</abbr></strong>
     <ul>
-      <li><a href="/TEHGAM/ADR/wiki/T2: Сводка">Сводка</a></li>
-      <li><a href="/TEHGAM/ADR/wiki/ADR: История">История ADR</a></li>
+      <li><a href="/TEHGAM/ADR/wiki/Информация о сервере">Информация о сервере</a></li>
+      <li><a href="http://www.tehgam.com/showthread.php?t=1618&page=3">Изменения в миссии</a></li>
     </ul>
   </li>
   <li><strong>Общие</strong>
